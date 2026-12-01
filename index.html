@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{color-scheme:light} body{margin:0} img{max-width:100%} [hidden]{display:none!important}</style>
+</head>
+<body>
+<title>Nắn chỉnh gương mặt đẹp tự nhiên</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap&subset=vietnamese">
+<style>
+/* Layout: a clinic handbook read on screen — sticky chapter rail on the left (wide screens),
+   one reading column (~68ch) on the right; technique cards read like treatment protocols. */
+:root {
+  --bg: #fbf8f4;
+  --paper: #ffffff;
+  --ink: #2b211b;
+  --ink-soft: #6a5a4e;
+  --rule: #e7dccf;
+  --brown: #7a3e1d;
+  --gold: #b07a3c;
+  --tech-head: #7a4a33;
+  --tech-label: #f3e6da;
+  --note-bg: #e8f3f6;
+  --note-ink: #23505e;
+  --exp-bg: #fff6e5;
+  --callout-bg: #fff1cc;
+  --callout-line: #c99a3b;
+  --thead: #ead7c6;
+  --row-alt: #fbf6f1;
+  --wm: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='300'%3E%3Ctext x='50%25' y='50%25' transform='rotate(-30 210 150)' text-anchor='middle' font-family='Times New Roman,Cambria,serif' font-size='34' font-weight='700' fill='rgba(150,95,50,0.075)'%3EDR Minh Long %C4%90%C3%A0o%3C/text%3E%3C/svg%3E");
+  --f-display: "Lora", "Noto Serif", Cambria, "Times New Roman", "Palatino Linotype", serif;
+  --f-body: "Be Vietnam Pro", "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+  --step-0: 1.02rem; --step-1: 1.2rem; --step-2: 1.5rem; --step-3: 2.1rem; --step-4: clamp(2.2rem, 6vw, 3.4rem);
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #17120f; --paper: #1f1915; --ink: #efe6dc; --ink-soft: #b9a898; --rule: #3a2f27;
+  --brown: #e3a77c; --gold: #d9a865; --tech-head: #5a3524; --tech-label: #2b221c;
+  --note-bg: #16292f; --note-ink: #a9d6e2; --exp-bg: #2a2216; --callout-bg: #3a2e12; --callout-line: #c99a3b;
+  --thead: #3a2c22; --row-alt: #231c17;
+  --wm: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='300'%3E%3Ctext x='50%25' y='50%25' transform='rotate(-30 210 150)' text-anchor='middle' font-family='Times New Roman,Cambria,serif' font-size='34' font-weight='700' fill='rgba(230,180,130,0.06)'%3EDR Minh Long %C4%90%C3%A0o%3C/text%3E%3C/svg%3E");
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #17120f; --paper: #1f1915; --ink: #efe6dc; --ink-soft: #b9a898; --rule: #3a2f27;
+  --brown: #e3a77c; --gold: #d9a865; --tech-head: #5a3524; --tech-label: #2b221c;
+  --note-bg: #16292f; --note-ink: #a9d6e2; --exp-bg: #2a2216; --callout-bg: #3a2e12; --callout-line: #c99a3b;
+  --thead: #3a2c22; --row-alt: #231c17;
+  --wm: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='300'%3E%3Ctext x='50%25' y='50%25' transform='rotate(-30 210 150)' text-anchor='middle' font-family='Times New Roman,Cambria,serif' font-size='34' font-weight='700' fill='rgba(230,180,130,0.06)'%3EDR Minh Long %C4%90%C3%A0o%3C/text%3E%3C/svg%3E");
+  color-scheme: dark }
+
+html { scroll-behavior: smooth; scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 70px); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: var(--step-0); line-height: 1.7;
+  -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--paper); }
+.wm { position: fixed; inset: 0; pointer-events: none; z-index: 20; background-image: var(--wm); background-repeat: repeat; }
+
+/* top bar */
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 25; background: var(--paper); border-bottom: 1px solid var(--rule);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 10px;
+  display: flex; align-items: center; gap: 14px; }
+.brand { font-family: var(--f-display); font-weight: 700; color: var(--brown); letter-spacing: .02em; white-space: nowrap; }
+.bar-title { color: var(--ink-soft); font-size: .86rem; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar-progress { position: absolute; left: 0; bottom: -1px; height: 2px; background: var(--gold); width: 0; }
+
+/* cover */
+.cover { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 8px; }
+.cover-inner { max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: center; }
+.cover-inner > * { min-width: 0; }
+.cover img { width: 100%; height: auto; border-radius: 6px; display: block; }
+.kicker { font-size: .78rem; font-weight: 700; letter-spacing: .28em; color: var(--gold); text-transform: uppercase; margin: 0 0 10px; }
+.cover h1 { font-family: var(--f-display); font-size: var(--step-4); line-height: 1.12; margin: 0; color: var(--brown); text-wrap: balance; }
+.cover h1 em { display: block; color: var(--gold); font-weight: 500; }
+.cover .sub { color: var(--ink-soft); font-style: italic; margin: 14px 0 18px; }
+.cover .author { font-family: var(--f-display); font-weight: 700; letter-spacing: .14em; color: var(--brown); margin: 0; }
+.cover .hint { margin-top: 18px; font-size: .86rem; color: var(--ink-soft); border-left: 3px solid var(--gold); padding-left: 10px; }
+
+/* shell */
+.shell { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 44px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 80px; }
+.rail { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 64px); align-self: start; max-height: calc(100vh - 90px); overflow: auto; font-size: .88rem; }
+.rail summary { list-style: none; cursor: pointer; font-weight: 700; color: var(--brown); padding: 6px 0; }
+.rail summary::-webkit-details-marker { display: none; }
+.rail ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.rail a { color: var(--ink-soft); text-decoration: none; display: block; padding: 4px 8px; border-radius: 4px; border-left: 2px solid transparent; }
+.rail a:hover, .rail a:focus-visible { color: var(--ink); background: var(--row-alt); outline: none; }
+.rail a.on { color: var(--brown); border-left-color: var(--gold); background: var(--row-alt); font-weight: 600; }
+.toc-part a { font-weight: 700; color: var(--ink); margin-top: 10px; text-transform: none; }
+.toc-ch a { padding-left: 16px; }
+
+.book { min-width: 0; max-width: 72ch; }
+.book p { margin: 0 0 .9em; }
+.book h2.part { font-family: var(--f-display); font-size: var(--step-3); color: var(--brown); margin: 2.4em 0 .4em; padding-bottom: .3em;
+  border-bottom: 2px solid var(--gold); text-wrap: balance; }
+.book h2.part:first-child { margin-top: .2em; }
+.book h3.chapter { font-family: var(--f-display); font-size: var(--step-2); color: var(--ink); margin: 2em 0 .6em; text-wrap: balance; }
+.book h4 { font-size: var(--step-1); color: var(--brown); margin: 1.6em 0 .5em; }
+.book ul, .book ol { margin: 0 0 1em; padding-left: 1.3em; }
+.book li { margin: .2em 0; }
+.book li::marker { color: var(--gold); }
+.book strong { color: var(--ink); font-weight: 700; }
+
+.fig { margin: 1.4em 0; }
+.fig img, .img-grid img, .box img { max-width: 100%; height: auto; display: block; margin: 0 auto; border-radius: 4px; pointer-events: none; }
+.fig figcaption, .video figcaption { font-size: .85rem; color: var(--ink-soft); font-style: italic; text-align: center; margin-top: .5em; }
+.img-grid { display: grid; gap: 10px; margin: 1.2em 0 .4em; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.img-grid > div { min-width: 0; }
+
+blockquote.lead { margin: 1em 0 1.4em; padding: 14px 18px; background: var(--row-alt); border-left: 4px solid var(--brown);
+  font-family: var(--f-display); font-style: italic; color: var(--brown); }
+blockquote.lead p { margin: 0; }
+aside.note { background: var(--note-bg); color: var(--note-ink); padding: 12px 16px; border-radius: 6px; margin: 1.2em 0; }
+aside.note p { margin: 0 0 .4em; } aside.note p:last-child { margin: 0; }
+.note-title { font-weight: 700; text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; }
+aside.exp { background: var(--exp-bg); border: 1px solid var(--callout-line); padding: 14px 18px; border-radius: 6px; margin: 1.4em 0; }
+aside.exp p { margin: 0 0 .55em; }
+aside.exp p:last-child { margin-bottom: 0; }
+.exp-title { font-family: var(--f-display); font-weight: 700; color: var(--brown); font-size: var(--step-1); }
+.exp-title::before { content: "✍ "; }
+.exp-intro { font-style: italic; color: var(--ink-soft); }
+.exp-q { font-weight: 700; color: var(--brown); margin-top: .9em !important; }
+.exp-q::before { content: "▸ "; color: var(--gold); }
+.exp-img { display: flex; flex-direction: column; align-items: center; gap: 10px; margin: .8em 0; }
+.exp-img img { width: 200px; max-width: 100%; height: auto; border-radius: 8px; pointer-events: none; }
+.zalo-btn { display: inline-block; background: #0068ff; color: #fff; font-weight: 700; text-decoration: none; padding: 9px 18px; border-radius: 999px; }
+.zalo-btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.callout { background: var(--callout-bg); border: 2px solid var(--callout-line); color: var(--brown); font-weight: 700; font-size: var(--step-1);
+  text-align: center; padding: 12px 14px; border-radius: 6px; margin: 1.2em 0 .6em; letter-spacing: .02em; }
+
+/* technique card = protocol sheet */
+.tech { margin: 1.2em 0 1.4em; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; background: var(--paper); }
+.tech h4 { margin: 0; background: var(--tech-head); color: #fff7ef; font-size: 1rem; padding: 9px 14px; }
+.tech dl { margin: 0; display: grid; grid-template-columns: minmax(90px, 9.5rem) minmax(0, 1fr); }
+.tech dt, .tech dd { margin: 0; padding: 8px 14px; border-top: 1px solid var(--rule); }
+.tech dt { background: var(--tech-label); font-weight: 600; color: var(--brown); font-size: .92rem; }
+.tech dd p { margin: 0; }
+
+.table-wrap { overflow-x: auto; margin: 1.2em 0; border: 1px solid var(--rule); border-radius: 6px; }
+table { border-collapse: collapse; width: 100%; font-size: .93rem; background: var(--paper); }
+th, td { text-align: left; vertical-align: top; padding: 8px 12px; border-bottom: 1px solid var(--rule); }
+th { background: var(--thead); color: var(--ink); font-weight: 700; }
+tbody tr:nth-child(even) td { background: var(--row-alt); }
+th p, td p { margin: 0; }
+
+.video { margin: 1.2em 0 1.8em; background: var(--paper); border: 1px solid var(--rule); border-radius: 8px; padding: 10px; }
+.video-head { display: flex; gap: 10px; align-items: center; margin: 2px 4px 10px; flex-wrap: wrap; }
+.video-tag { background: var(--brown); color: var(--paper); font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; padding: 3px 8px; border-radius: 3px; }
+.video-title { font-weight: 700; color: var(--ink); }
+.video video { width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; border-radius: 4px; background: #000; }
+.video.portrait { max-width: 340px; margin-inline: auto; }
+.video.portrait video { aspect-ratio: 9 / 16; }
+
+.endnote { margin-top: 3em; padding-top: 1em; border-top: 1px solid var(--rule); color: var(--ink-soft); font-size: .86rem; }
+
+@media (max-width: 900px) {
+  .shell { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .rail { position: static; max-height: none; border: 1px solid var(--rule); border-radius: 6px; padding: 4px 12px; background: var(--paper); }
+  .cover-inner { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .bar-title { display: none; }
+}
+@media (max-width: 480px) { .tech dl { grid-template-columns: minmax(0, 1fr); } .tech dt { border-bottom: 0; } .img-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* no printing: the printed page shows only a notice */
+@media print {
+  body > *:not(.print-note) { display: none !important; }
+  .print-note { display: block !important; font: 16px/1.6 "Times New Roman", Cambria, serif; padding: 40px; }
+}
+.print-note { display: none; }
+</style>
+
+<div class="wm" aria-hidden="true"></div>
+<div class="print-note">Cẩm nang “Nắn chỉnh gương mặt đẹp tự nhiên” của DR Minh Long Đào chỉ dùng để đọc trực tuyến và không hỗ trợ in.</div>
+
+<header class="bar">
+  <span class="brand">DR Minh Long Đào</span>
+  <span class="bar-title">Cẩm nang thực hành · Nắn chỉnh gương mặt đẹp tự nhiên</span>
+  <span class="bar-progress" id="progress"></span>
+</header>
+
+<section class="cover">
+  <div class="cover-inner">
+    <div><img src="assets/hinh-32.jpg" width="1400" height="933" alt="Nắn chỉnh gương mặt" loading="lazy" draggable="false"></div>
+    <div>
+      <p class="kicker">Cẩm nang thực hành</p>
+      <h1>Nắn chỉnh gương mặt <em>đẹp tự nhiên</em></h1>
+      <p class="sub">Nắn chỉnh xương sọ – mặt kết hợp kinh lạc Đông y</p>
+      <p class="author">DR MINH LONG ĐÀO</p>
+      <p class="hint">Ebook có 5 video đọc tên từng vị trí xương, phát ngay trong trang. Bật âm thanh khi xem.</p>
+    </div>
+  </div>
+</section>
+
+<div class="shell">
+  <nav class="rail" aria-label="Mục lục">
+    <details id="toc" open>
+      <summary>Mục lục</summary>
+      <ol>
+<li class="toc-part"><a href="#loi-noi-dau">Lời nói đầu</a></li>
+<li class="toc-part"><a href="#cach-su-dung-cam-nang">Cách sử dụng cẩm nang</a></li>
+<li class="toc-part"><a href="#phan-i-nen-tang">PHẦN I – NỀN TẢNG</a></li>
+<li class="toc-ch"><a href="#chuong-1-xuong-so-khong-dung-yen">Chương 1. Xương sọ không đứng yên</a></li>
+<li class="toc-ch"><a href="#chuong-2-he-mang-cang-tuong-ho-va-nhip-so-cung">Chương 2. Hệ màng căng tương hỗ và nhịp sọ-cùng</a></li>
+<li class="toc-ch"><a href="#chuong-3-ky-nang-so-nan">Chương 3. Kỹ năng sờ nắn</a></li>
+<li class="toc-ch"><a href="#chuong-4-nguyen-tac-tac-dong">Chương 4. Nguyên tắc tác động</a></li>
+<li class="toc-ch"><a href="#chuong-5-kinh-lac-vung-dau-noi-dong-tay-gap-nhau">Chương 5. Kinh lạc vùng đầu – nơi Đông Tây gặp nhau</a></li>
+<li class="toc-part"><a href="#phan-ii-ky-thuat-theo-tung-xuong">PHẦN II – KỸ THUẬT THEO TỪNG XƯƠNG</a></li>
+<li class="toc-ch"><a href="#chuong-6-xuong-cham">Chương 6. Xương chẩm</a></li>
+<li class="toc-ch"><a href="#chuong-7-xuong-buom">Chương 7. Xương bướm</a></li>
+<li class="toc-ch"><a href="#chuong-8-xuong-thai-duong">Chương 8. Xương thái dương</a></li>
+<li class="toc-ch"><a href="#chuong-9-xuong-dinh">Chương 9. Xương đỉnh</a></li>
+<li class="toc-ch"><a href="#chuong-10-xuong-tran">Chương 10. Xương trán</a></li>
+<li class="toc-ch"><a href="#chuong-11-xuong-sang">Chương 11. Xương sàng</a></li>
+<li class="toc-ch"><a href="#chuong-12-xuong-go-ma">Chương 12. Xương gò má</a></li>
+<li class="toc-ch"><a href="#chuong-13-xuong-ham-tren">Chương 13. Xương hàm trên</a></li>
+<li class="toc-ch"><a href="#chuong-14-xuong-ham-duoi-va-khop-thai-duong-ham">Chương 14. Xương hàm dưới và khớp thái dương-hàm</a></li>
+<li class="toc-part"><a href="#phan-iii-ung-dung">PHẦN III – ỨNG DỤNG</a></li>
+<li class="toc-ch"><a href="#chuong-15-bang-tra-theo-trieu-chung">Chương 15. Bảng tra theo triệu chứng</a></li>
+<li class="toc-ch"><a href="#chuong-16-mat-doi-xung-khuon-mat">Chương 16. Mất đối xứng khuôn mặt</a></li>
+<li class="toc-ch"><a href="#chuong-17-quy-trinh-mot-buoi-tri-lieu-mau">Chương 17. Quy trình một buổi trị liệu mẫu</a></li>
+<li class="toc-ch"><a href="#chuong-18-an-toan-va-chong-chi-dinh">Chương 18. An toàn và chống chỉ định</a></li>
+<li class="toc-ch"><a href="#phu-luc-a-phieu-ghi-chep-ca">Phụ lục A. Phiếu ghi chép ca</a></li>
+<li class="toc-ch"><a href="#phu-luc-b-thuat-ngu-viet-anh">Phụ lục B. Thuật ngữ Việt – Anh</a></li>
+<li class="toc-ch"><a href="#tai-lieu-tham-khao">Tài liệu tham khảo</a></li>
+      </ol>
+    </details>
+  </nav>
+  <main class="book" id="book">
+<h2 class="part" id="loi-noi-dau">Lời nói đầu</h2>
+<blockquote class="lead"><p><em>Sự giao thoa giữa Đông y và Tây y chính là điểm chung: khi cấu trúc sọ – mặt bị di lệch, đồng thời các đường kinh lạc đi qua vùng đó cũng bị ứ trệ, gây rối loạn tại những điểm huyệt tương ứng với vị trí sọ – mặt ấy.</em></p></blockquote>
+<p><em><strong>Gương mặt là món quà đầu tiên tạo hoá trao cho mỗi người – điều người khác nhìn thấy trước khi ta kịp nói một lời.</strong></em></p>
+<p>Giữ gìn vẻ đẹp ấy không chỉ là chuyện của mỹ phẩm hay những lần làm đẹp vội vàng. Nó cần một người hiểu cấu trúc bên dưới làn da: hiểu xương, hiểu khớp, hiểu dòng khí huyết – để giúp bạn giữ lại nét đẹp tự nhiên mà cha mẹ, tổ tiên đã trao truyền, thay vì cố gắng biến mình thành một người khác.</p>
+<p>Cuốn cẩm nang này đi theo con đường ấy: không dao kéo, không kim tiêm – chỉ đôi bàn tay, một lực nhẹ chừng 5–10 gam, và sự thấu hiểu cấu trúc sọ – mặt dưới cả hai góc nhìn Đông y và Tây y.</p>
+<p>Một bên má căng hơn bên kia, đôi mày không còn ngang bằng, quầng mắt mệt mỏi dù đã ngủ đủ, hay cơn đau đầu âm ỉ không rõ nguyên do – đó thường không chỉ là chuyện của làn da. Phía sau gương mặt là 22 chiếc xương sọ được nối với nhau bằng những đường khớp khâu mềm dẻo, một hệ màng bao bọc não bộ và dòng dịch não tủy chảy theo nhịp riêng. Khi hệ thống ấy lệch đi dù chỉ một chút, gương mặt sẽ “kể” lại điều đó.</p>
+<p>Cẩm nang này được viết cho người làm nghề: kỹ thuật viên, học viên và những ai muốn hiểu – rồi chạm đúng – vào cấu trúc sọ mặt. Mỗi kỹ thuật được trình bày gọn trong một khung thực hành: nhận biết, đặt tay, thực hiện, dấu hiệu giải phóng và lưu ý an toàn. Bên cạnh đó là các huyệt vị liên quan, để bạn nhìn cùng một vùng bằng cả hai con mắt Đông – Tây.</p>
+<p>Cuối mỗi chương có khung <strong>“Kinh nghiệm từ DR Minh Long Đào”</strong> – nơi chia sẻ những ca thực tế, mẹo nghề và bài học rút ra sau nhiều năm làm nghề.</p>
+<figure class="fig"><img src="assets/hinh-01.jpg" width="1400" height="1045" alt="" loading="lazy" draggable="false"><figcaption><em>Kết quả thực tế tại DR Minh Long Đào: trước và sau 10 ngày nắn chỉnh không xâm lấn. Kết quả có thể khác nhau tùy cơ địa mỗi người.</em></figcaption></figure>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Thực ra, chỉ cần nhìn cách sắp xếp và khoảng cách các ngũ quan trên gương mặt, cùng ánh nhìn của đôi mắt, ta đã có thể đoán được mức độ sai lệch nhiều hay ít, tùy theo khuôn mặt và cấu trúc mặt của từng người.</p><p class="exp-q">Vì sao tôi chọn nắn chỉnh không xâm lấn?</p><p>Vì đây là bộ công cụ đánh giá dựa trên khoa học thực nghiệm và cấu trúc giải phẫu thực tế. Phương pháp an toàn, không nguy hiểm khi người thực hành thật sự hiểu và làm thật nhẹ nhàng, tinh tế.</p><p class="exp-q">Câu chuyện khách hàng đầu tiên khiến tôi tin vào phương pháp này</p><p>Tôi có một người bạn hay than phiền rằng mỗi lần trang điểm rất vất vả, vì hai đường chân mày không đều nhau, gò má bên cao bên thấp nên khó tô vẽ theo ý muốn. Quan sát kỹ, tôi thấy sự sai lệch khá rõ, và tôi tiến hành nắn chỉnh mặt và sọ cho cô. Sau khoảng 30 phút nắn tỉ mỉ, gương mặt cô cân đối, hài hòa hơn rõ rệt. Cô không còn phải mất thời gian trang điểm cầu kỳ: chỉ một lớp phấn nền nhẹ và chút má hồng là đã toát lên vẻ đẹp hài hòa vốn có. Điều bất ngờ là tình trạng chảy nước mũi do viêm xoang kéo dài của cô cũng giảm hẳn.</p><p>Vừa hỗ trợ giảm triệu chứng, vừa làm đẹp – đó chính là điều tôi muốn lan tỏa đến các bạn yêu nghề làm đẹp và trị liệu. (Kết quả ở mỗi người có thể khác nhau.)</p><p class="exp-q">Điều tôi mong người đọc nhận được từ cuốn cẩm nang</p><p>Các bạn có thêm kiến thức và một góc nhìn mới: chỉ với đôi bàn tay, ta có thể giúp cân bằng lại gương mặt theo hướng tự nhiên, dựa trên khoa học.</p><p class="exp-q">Lưu ý – miễn trừ trách nhiệm</p><p>Chúng tôi miễn trừ trách nhiệm đối với mọi phát sinh không mong muốn nếu quý vị không tuân thủ phương pháp, dùng thủ thuật thô bạo hoặc dụng cụ ngoài đôi bàn tay. Lực tay cao nhất chỉ khoảng 10 gam cho mỗi lần nắn. Nếu đôi tay chưa đủ mềm mại để cảm nhận tinh tế, xin hãy luyện cảm giác tay thật nhẹ nhàng, như “nhặt hoa xếp vòng”.</p><p>Phương pháp phù hợp hơn với người đã có kiến thức giải phẫu học của ngành y, kèm theo sự chăm sóc tận tâm và tình yêu nghề.</p></aside>
+<h2 class="part" id="cach-su-dung-cam-nang">Cách sử dụng cẩm nang</h2>
+<p>Cẩm nang gồm ba phần, có thể đọc theo thứ tự hoặc tra cứu theo nhu cầu:</p>
+<ul>
+<li><strong>Phần I – Nền tảng:</strong> hiểu vì sao xương sọ “chuyển động”, hệ màng căng tương hỗ, kỹ năng sờ nắn và các nguyên tắc tác động.</li>
+<li><strong>Phần II – Kỹ thuật theo từng xương:</strong> chín chương cho chín vùng xương sọ – mặt, mỗi chương gồm vị trí, dấu hiệu rối loạn, huyệt liên quan và các kỹ thuật thực hành.</li>
+<li><strong>Phần III – Ứng dụng:</strong> bảng tra theo triệu chứng, theo kiểu mất đối xứng khuôn mặt, quy trình một buổi trị liệu mẫu và các lưu ý an toàn.</li>
+</ul>
+<p>Trong sách có ba loại khung:</p>
+<div class="table-wrap"><table><thead><tr><th><p><strong>Khung</strong></p></th><th><p><strong>Ý nghĩa</strong></p></th></tr></thead><tbody><tr><td><p>Khung kỹ thuật (nền be)</p></td><td><p>Các bước thực hiện một kỹ thuật cụ thể</p></td></tr><tr><td><p>Ghi nhớ (nền xanh nhạt)</p></td><td><p>Điểm then chốt, mẹo hoặc cảnh báo cần lưu ý</p></td></tr><tr><td><p>Kinh nghiệm từ DR Minh Long Đào</p></td><td><p>Phần tác giả bổ sung từ thực tế làm nghề</p></td></tr></tbody></table></div>
+<figure class="fig"><img src="assets/hinh-02.jpg" width="1400" height="788" alt="" loading="lazy" draggable="false"><figcaption><em>Sơ đồ tư duy: Nắn chỉnh gương mặt</em></figcaption></figure>
+<aside class="note"><p class="note-title">Ghi nhớ</p><p>Lực tay trong mọi kỹ thuật của cẩm nang đều rất nhẹ – thường chỉ 5 đến 10 gam, tương đương trọng lượng một đồng xu. Nếu bạn phải “ấn”, nghĩa là bạn đang dùng quá lực.</p></aside>
+<h2 class="part" id="phan-i-nen-tang">PHẦN I – NỀN TẢNG</h2>
+<h3 class="chapter" id="chuong-1-xuong-so-khong-dung-yen">Chương 1. Xương sọ không đứng yên</h3>
+<figure class="video portrait"><div class="video-head"><span class="video-tag">Video</span><span class="video-title">22 xương sọ khớp lại thành hộp sọ</span></div><video controls autoplay muted loop playsinline preload="metadata" controlslist="nodownload noplaybackrate" disablepictureinpicture poster="video/A0_lap-rap-22-xuong.jpg" src="video/A0_lap-rap-22-xuong.mp4"></video><figcaption>Hình minh hoạ 10 giây: các xương sọ não và xương mặt ghép lại qua những đường khớp khâu. Bấm vào video để bật tiếng.</figcaption></figure>
+<h4>Điều cần biết</h4>
+<p>Từng có quan niệm cho rằng các khớp khâu sọ liền lại và bất động khi trưởng thành. Các nghiên cứu sau này cho thấy điều ngược lại: khớp khâu vẫn “mở”, có mô sợi, mạch máu, đầu tận thần kinh và vẫn cho phép những chuyển động rất nhỏ suốt đời.</p>
+<div class="table-wrap"><table><thead><tr><th><p><strong>Nghiên cứu</strong></p></th><th><p><strong>Phát hiện chính</strong></p></th></tr></thead><tbody><tr><td><p>Retzlaff (1976–1987)</p></td><td><p>Khớp khâu sọ vẫn chưa liền suốt đời, chứa thần kinh và mạch máu</p></td></tr><tr><td><p>Ueno (1984)</p></td><td><p>Đo được chuyển động nhỏ của xương sọ bằng đồng vị phóng xạ</p></td></tr><tr><td><p>Heisey &amp; Adams (1993)</p></td><td><p>Chuyển động xương sọ tương quan với áp lực nội sọ (nghiên cứu trên mèo)</p></td></tr><tr><td><p>Nelson (2006)</p></td><td><p>MRI động ghi nhận chuyển động nhịp nhàng theo dao động dịch não tủy</p></td></tr><tr><td><p>Sabini &amp; Elkowitz (2006)</p></td><td><p>Khớp khâu người trưởng thành chưa hóa xương hoàn toàn</p></td></tr><tr><td><p>Kroman (2012)</p></td><td><p>Mô phỏng cho thấy khớp khâu linh hoạt, giúp hấp thụ lực tác động</p></td></tr></tbody></table></div>
+<h4>Bên trong một khớp khâu</h4>
+<ul>
+<li><strong>Mô sợi (dây chằng khớp khâu):</strong> lớp mô liên kết nối hai bờ xương. Từ lớp mô này, các sợi Sharpey (sợi xuyên – những bó sợi collagen) cắm sâu vào bờ xương như những chiếc neo, giúp khớp vừa chắc vừa có độ đàn hồi nhẹ.</li>
+<li><strong>Tế bào tạo xương:</strong> giúp xương phát triển và tự sửa chữa.</li>
+<li><strong>Mạch máu và đầu tận thần kinh:</strong> nuôi dưỡng và cảm nhận sức căng – lý do khớp khâu bị căng có thể gây đau.</li>
+<li><strong>Màng xương và điểm bám màng cứng:</strong> truyền lực giữa hộp sọ và hệ thần kinh trung ương.</li>
+<li><strong>Mép răng cưa:</strong> các xương cài vào nhau, tăng độ vững mà vẫn linh hoạt.</li>
+</ul>
+<h4>Vì sao điều này quan trọng với gương mặt</h4>
+<ul>
+<li><strong>Lưu thông dịch não tủy:</strong> chuyển động nhỏ của sọ hỗ trợ dòng dịch nuôi dưỡng và làm sạch não.</li>
+<li><strong>Điều hòa thần kinh:</strong> liên quan đến hệ phó giao cảm – trạng thái thư giãn, phục hồi.</li>
+<li><strong>Giảm xóc:</strong> khớp khâu linh hoạt giúp hấp thụ chấn động, hạn chế căng tích tụ.</li>
+<li><strong>Dây thần kinh sọ và xoang:</strong> xương bị hạn chế có thể gây ù tai, chóng mặt, đau mặt, nghẹt xoang.</li>
+<li><strong>Tư thế và cân đối:</strong> sọ lệch kéo theo căng cổ vai, lệch tư thế và mất cân đối khuôn mặt.</li>
+</ul>
+<figure class="fig"><img src="assets/hinh-03.jpg" width="1400" height="1060" alt="" loading="lazy" draggable="false"><figcaption><em>Hộp sọ nhìn từ trên xuống: xương trán, hai xương đỉnh, xương chẩm và các khớp vành, dọc giữa, lambda.</em></figcaption></figure>
+<figure class="video"><div class="video-head"><span class="video-tag">Video</span><span class="video-title">Xương sọ nhìn từ trên xuống</span></div><video controls preload="none" playsinline controlslist="nodownload noplaybackrate" disablepictureinpicture poster="video/A1_so-nhin-tu-tren.jpg" src="video/A1_so-nhin-tu-tren.mp4"></video><figcaption>Bật âm thanh để nghe đọc tên từng vị trí xương.</figcaption></figure>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Nếu khách hay than đau vùng đỉnh đầu, hãy nghĩ ngay đến khớp khâu ở vùng này.</p><p class="exp-q">Những dấu hiệu trên gương mặt khiến tôi nghĩ ngay đến hạn chế ở khớp khâu</p><p>Khách thường hay lấy tay xoa vùng đầu này (không phải ai cũng vậy).</p><p class="exp-q">Cách tôi giải thích “xương sọ chuyển động” cho khách hàng dễ hiểu</p><p>Tôi dùng hơi thở của khách để kiểm tra, giúp họ tự cảm nhận: khi ấn vào vùng bị hạn chế, khách thấy đau hơn.</p></aside>
+<h3 class="chapter" id="chuong-2-he-mang-cang-tuong-ho-va-nhip-so-cung">Chương 2. Hệ màng căng tương hỗ và nhịp sọ-cùng</h3>
+<h4>Ba nếp màng giữ thăng bằng cho sọ</h4>
+<ul>
+<li><strong>Liềm đại não:</strong> chia đôi hai bán cầu não, bám từ xương sàng (mào gà) đến xương chẩm.</li>
+<li><strong>Lều tiểu não:</strong> ngăn đại não với tiểu não, bám vào xương bướm, thái dương và chẩm.</li>
+<li><strong>Liềm tiểu não:</strong> nếp nhỏ chia đôi tiểu não.</li>
+</ul>
+<p>Ba nếp màng này hoạt động như một hệ “dây treo”: kéo căng ở chỗ này sẽ truyền lực sang chỗ khác. Vì vậy một xương bị hạn chế có thể ảnh hưởng đến cả hệ thống – ví dụ xương chẩm căng làm lều tiểu não căng, kéo theo xương thái dương và xương bướm.</p>
+<h4>Nhịp sọ-cùng</h4>
+<p>Hệ sọ-cùng có một nhịp rất nhẹ gồm hai pha: <strong>gập</strong> (sọ giãn rộng nhẹ) và <strong>duỗi</strong> (sọ thu hẹp nhẹ). Khi bắt được nhịp, bạn sẽ cảm thấy như thủy triều “lên – xuống” dưới tay. Nhịp đều, cân đối hai bên là dấu hiệu khỏe mạnh; nhịp yếu, lệch hoặc không đều gợi ý có hạn chế.</p>
+<aside class="note"><p class="note-title">Ghi nhớ</p><p>Giải phóng màng chính là chìa khóa của nắn chỉnh sọ: khi màng hết căng, xương tự trở về chuyển động tự nhiên mà không cần dùng lực.</p></aside>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Ấn vào vùng sau ót (sau gáy) của khách để tìm điểm đau – nơi có thể đang tắc nghẽn nhiều.</p><p class="exp-q">Cảm giác “bắt nhịp” lần đầu của tôi và cách tôi luyện tập</p><p>Thở ra cùng nhịp thở của khách, giữ tâm tĩnh lặng và tập trung để tìm nhịp.</p><p class="exp-q">Những trường hợp nhịp sọ-cùng yếu tôi thường gặp</p><p>Người bị vẹo cột sống, căng thẳng (stress) kéo dài, thiếu máu, ít vận động.</p></aside>
+<h3 class="chapter" id="chuong-3-ky-nang-so-nan">Chương 3. Kỹ năng sờ nắn</h3>
+<h4>Chạm đúng lực</h4>
+<ul>
+<li>Lực tay khoảng <strong>5–10 gam</strong> – chỉ vừa đủ chạm da và xương bên dưới.</li>
+<li>Dùng phần thịt đầu ngón tay, thả lỏng cổ tay và vai, tì khuỷu tay lên bàn để giữ ổn định.</li>
+<li>Nhắm mắt nếu cần để tập trung vào cảm giác ở đầu ngón tay.</li>
+</ul>
+<p class="callout"><strong>ẤN NHẸ LÊN CÂN – GIỮ MỨC LỰC 5–10 GAM</strong></p>
+<figure class="fig"><img src="assets/hinh-04.jpg" width="1400" height="963" alt="" loading="lazy" draggable="false"><figcaption><strong>Ấn nhẹ lên cân, giữ mức lực 5–10 gam – đây là lực dùng cho hầu hết kỹ thuật trong cẩm nang.</strong></figcaption></figure>
+<h4>Phân biệt bình thường và hạn chế</h4>
+<div class="table-wrap"><table><thead><tr><th><p><strong>Cảm giác dưới tay</strong></p></th><th><p><strong>Ý nghĩa</strong></p></th></tr></thead><tbody><tr><td><p>Mềm, dẻo, có độ “nhún” nhẹ</p></td><td><p>Khớp khâu, xương chuyển động bình thường</p></td></tr><tr><td><p>Cứng như gỗ, không nhún, như bị “chặn”</p></td><td><p>Có hạn chế – cần giải phóng</p></td></tr><tr><td><p>Một bên chặt hơn bên kia</p></td><td><p>Mất cân bằng – ưu tiên xử lý bên chặt</p></td></tr></tbody></table></div>
+<h4>Dấu hiệu giải phóng (release)</h4>
+<ul>
+<li>Mô mềm ra, dịu xuống dưới tay.</li>
+<li>Một chuyển động nhỏ như “trượt” hoặc “lướt” về phía dễ chịu.</li>
+<li>Cảm giác ấm lên, hoặc nhịp đập rõ hơn tại chỗ.</li>
+<li>Nhịp sọ-cùng đều và mạnh hơn sau đó.</li>
+<li>Khách thở sâu, thở dài, vai hạ xuống, cơ thể nằm yên hơn.</li>
+<li>Đôi khi có phản ứng cảm xúc: rơi nước mắt, nhẹ nhõm – hãy để tự nhiên.</li>
+</ul>
+<h4>Tháo xoắn (unwinding)</h4>
+<p>Khi mô bắt đầu buông, cơ thể có thể chuyển động nhẹ một cách tự phát – xoay, đung đưa, vặn nhẹ. Vai trò của bạn là <strong>đi theo, không dẫn dắt và không cản</strong>. Khi chuyển động tự dừng, quá trình đã hoàn tất.</p>
+<h4>Điểm tĩnh (still point)</h4>
+<p>Là lúc nhịp sọ-cùng tạm dừng vài giây đến vài phút – như nút “khởi động lại” của hệ thần kinh. Sau điểm tĩnh, nhịp thường trở lại cân bằng hơn. Khách thường thấy rất thư thái, có khi buồn ngủ.</p>
+<aside class="note"><p class="note-title">Ghi nhớ</p><p>Đừng vội. Nhiều người mới học bỏ tay ra ngay trước khi sự giải phóng xảy ra. Hãy giữ thêm 30 giây sau khi bạn nghĩ “chắc đủ rồi”.</p></aside>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Cắt móng tay thật ngắn, sát đầu ngón, mới cảm nhận được da đầu và nhịp chuyển động của sọ.</p><p class="exp-q">Bài tập luyện cảm giác tay tôi dùng cho học viên</p><p>Chụm các đầu ngón tay lại, đặt dưới vùng ót của khách, nhắm mắt và cảm nhận.</p><p class="exp-q">Những phản ứng bất ngờ của khách khi giải phóng và cách tôi xử lý</p><p>Khách thường thấy thoải mái hơn và tươi tỉnh lên.</p></aside>
+<h3 class="chapter" id="chuong-4-nguyen-tac-tac-dong">Chương 4. Nguyên tắc tác động</h3>
+<h4>Trực tiếp hay gián tiếp</h4>
+<div class="table-wrap"><table><thead><tr><th></th><th><p><strong>Phương pháp trực tiếp</strong></p></th><th><p><strong>Phương pháp gián tiếp</strong></p></th></tr></thead><tbody><tr><td><p>Hướng tác động</p></td><td><p>Đi về phía điểm hạn chế</p></td><td><p>Đi về phía dễ chịu, ra xa điểm hạn chế</p></td></tr><tr><td><p>Vai trò người làm</p></td><td><p>Chủ động dẫn mô</p></td><td><p>Thụ động, đi theo cơ thể</p></td></tr><tr><td><p>Phù hợp khi</p></td><td><p>Hạn chế cấu trúc rõ, khách chịu được</p></td><td><p>Khách nhạy cảm, sau sang chấn, đau mạn tính</p></td></tr></tbody></table></div>
+<h4>Giải phóng theo tư thế (PRT)</h4>
+<p>Đưa vùng căng vào tư thế làm ngắn mô (tư thế dễ chịu), giữ khoảng <strong>90 giây – 2 phút</strong>, rồi đưa về trung tính thật chậm. Phù hợp với người không chịu được lực mạnh.</p>
+<h4>“Nghe tiếng vó – nghĩ đến ngựa, đừng nghĩ đến ngựa vằn”</h4>
+<p>Bắt đầu từ nguyên nhân rõ ràng nhất. Khách đau đầu vùng gáy – hãy kiểm tra xương chẩm và các khớp quanh nó trước, rồi mới tìm đến những nguyên nhân sâu xa. Sau mỗi bước, đánh giá lại: rất nhiều lần, giải phóng vùng rõ nhất sẽ kéo theo cải thiện ở các vùng khác.</p>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Luôn xoa bóp nhẹ nhàng vùng cổ gáy trước khi làm.</p><p class="exp-q">Thứ tự xử lý quen thuộc của tôi trong một buổi trị liệu</p><p>Xoa bóp cổ → chạm bằng cách chụm các đầu ngón tay → thả ra → chạm lại.</p><p class="exp-q">Khi nào tôi chọn trực tiếp, khi nào chọn gián tiếp</p><p>Với khách quá nhạy cảm, nên làm gián tiếp.</p></aside>
+<h3 class="chapter" id="chuong-5-kinh-lac-vung-dau-noi-dong-tay-gap-nhau">Chương 5. Kinh lạc vùng đầu – nơi Đông Tây gặp nhau</h3>
+<p>Đầu là nơi hội tụ của các kinh dương. Khi một xương sọ lệch, Tây y thấy khớp khâu bị hạn chế, màng căng, dịch lưu thông kém; Đông y thấy kinh lạc đi qua vùng ấy ứ trệ và các huyệt nằm trên vị trí đó trở nên đau, căng. Hai cách nhìn – một gốc chung.</p>
+<div class="img-grid n2"><div><img src="assets/hinh-05.jpg" width="1045" height="1400" alt="" loading="lazy" draggable="false"></div><div><img src="assets/hinh-06.jpg" width="1045" height="1400" alt="" loading="lazy" draggable="false"></div></div>
+<p><em>Đường đi của các kinh mạch trên vùng đầu – cổ và tương ứng trên xương sọ.</em></p>
+<figure class="fig"><img src="assets/hinh-07.jpg" width="1400" height="840" alt="" loading="lazy" draggable="false"><figcaption><em>Các huyệt chính vùng đầu – mặt (tên tiếng Việt).</em></figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th><p><strong>Kinh</strong></p></th><th><p><strong>Đường đi trên đầu – mặt</strong></p></th><th><p><strong>Huyệt tiêu biểu</strong></p></th></tr></thead><tbody><tr><td><p>Mạch Đốc</p></td><td><p>Dọc giữa gáy, lên đỉnh đầu, xuống trán, sống mũi, môi trên</p></td><td><p>Phong phủ, Bách hội, Thần đình, Nhân trung</p></td></tr><tr><td><p>Mạch Nhâm</p></td><td><p>Giữa cổ trước, lên cằm, môi dưới</p></td><td><p>Liêm tuyền, Thừa tương</p></td></tr><tr><td><p>Kinh Bàng quang</p></td><td><p>Khóe mắt trong, lên trán, qua đỉnh, xuống gáy</p></td><td><p>Tình minh, Toản trúc, Thông thiên, Thiên trụ</p></td></tr><tr><td><p>Kinh Đởm</p></td><td><p>Đuôi mắt, quanh tai, thái dương, vòng ra gáy</p></td><td><p>Đồng tử liêu, Thính hội, Suất cốc, Dương bạch, Phong trì</p></td></tr><tr><td><p>Kinh Tam tiêu</p></td><td><p>Sau tai, vòng trên tai, tới đuôi lông mày</p></td><td><p>Ế phong, Giác tôn, Nhĩ môn, Ty trúc không</p></td></tr><tr><td><p>Kinh Tiểu trường</p></td><td><p>Cổ bên, gò má, trước tai</p></td><td><p>Thiên dung, Quyền liêu, Thính cung</p></td></tr><tr><td><p>Kinh Đại trường</p></td><td><p>Cổ, môi trên, cánh mũi</p></td><td><p>Phù đột, Nghênh hương</p></td></tr><tr><td><p>Kinh Vị</p></td><td><p>Dưới mắt, cánh mũi, khóe miệng, góc hàm, lên thái dương</p></td><td><p>Thừa khấp, Địa thương, Giáp xa, Hạ quan, Đầu duy</p></td></tr></tbody></table></div>
+<aside class="note"><p class="note-title">Ghi nhớ</p><p>Trong Phần II, mỗi chương xương có mục “Huyệt liên quan”. Khi kết thúc một kỹ thuật, ấn nhẹ hoặc day nhẹ các huyệt này có thể giúp đánh giá lại: huyệt bớt đau là dấu hiệu vùng đó đã được giải phóng.</p></aside>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Kinh lạc đi qua vùng đau quanh đầu thường để lại phản ứng kèm theo.</p><p class="exp-q">Các huyệt tôi hay kiểm tra trước và sau khi nắn chỉnh</p><p>Suất cốc, Phong trì, Ấn đường, Thái dương.</p><p class="exp-q">Một ca kết hợp nắn chỉnh sọ với day huyệt mang lại kết quả rõ rệt</p><p>Khách đau vùng quanh tai: sau khi day huyệt Suất cốc, cơn đau của khách giảm hẳn.</p></aside>
+<h2 class="part" id="phan-ii-ky-thuat-theo-tung-xuong">PHẦN II – KỸ THUẬT THEO TỪNG XƯƠNG</h2>
+<h3 class="chapter" id="chuong-6-xuong-cham">Chương 6. Xương chẩm</h3>
+<figure class="fig"><img src="assets/hinh-08.jpg" width="1400" height="788" alt="" loading="lazy" draggable="false"><figcaption><em>Sơ đồ tư duy: Xương chẩm</em></figcaption></figure>
+<h4>Vị trí và liên quan</h4>
+<p>Xương chẩm tạo nên đáy sọ phía sau, nối với đốt sống cổ thứ nhất (đốt đội). Nhiều dây thần kinh sọ (phế vị, phụ, hạ thiệt) đi qua vùng này, nên xương chẩm hạn chế có thể gây ảnh hưởng lan rộng.</p>
+<figure class="fig"><img src="assets/hinh-09.jpg" width="1400" height="1060" alt="" loading="lazy" draggable="false"><figcaption><em>Nền sọ nhìn từ dưới lên: xương chẩm với lỗ lớn xương chẩm và lồi cầu chẩm.</em></figcaption></figure>
+<figure class="video"><div class="video-head"><span class="video-tag">Video</span><span class="video-title">Xương sọ nhìn từ nền sọ</span></div><video controls preload="none" playsinline controlslist="nodownload noplaybackrate" disablepictureinpicture poster="video/A3_nen-so.jpg" src="video/A3_nen-so.mp4"></video><figcaption>Bật âm thanh để nghe đọc tên từng vị trí xương.</figcaption></figure>
+<h4>Dấu hiệu rối loạn thường gặp</h4>
+<ul>
+<li>Đau đầu bắt nguồn từ đáy sọ, đau nửa đầu.</li>
+<li>Cứng cổ, căng vai, tầm vận động cổ giảm; di chứng whiplash.</li>
+<li>Chóng mặt, mất thăng bằng, ù tai.</li>
+<li>Khó nuốt, thở nông, rối loạn tiêu hóa do căng dây phế vị.</li>
+<li>Tê bì cánh tay, mất ngủ, mệt mỏi mạn tính, lo âu.</li>
+</ul>
+<h4>Huyệt liên quan</h4>
+<p>Phong trì (GB20), Phong phủ (GV16), Thiên trụ (BL10), Não hộ (GV17), Hoàn cốt (GB12), Ế phong (TE17).</p>
+<h4>Đánh giá: sờ khớp khâu quanh xương chẩm</h4>
+<section class="tech"><h4>Kỹ thuật: Sờ nắn khớp chẩm-chũm và khớp lambda</h4><dl><dt>Tư thế</dt><dd><p>Khách nằm ngửa, bạn ngồi đầu bàn, hai tay ôm sau đầu</p></dd><dt>Đặt tay</dt><dd><p>Đầu ngón tay dọc phần dưới xương chẩm; sau tai tìm khớp chẩm-chũm; men theo chữ V ngược để tìm khớp lambda</p></dd><dt>Cảm nhận</dt><dd><p>Khớp khỏe mềm, có độ nhún; khớp hạn chế cứng, “kẹt”</p></dd><dt>So sánh</dt><dd><p>Luôn so hai bên – bên chặt hơn là bên cần xử lý</p></dd></dl></section>
+<h4>Kỹ thuật 1 – Giải phóng đáy sọ</h4>
+<section class="tech"><h4>Kỹ thuật: Giải phóng đáy sọ</h4><dl><dt>Tư thế</dt><dd><p>Khách nằm ngửa; bạn ngồi đầu bàn, cẳng tay tựa lên bàn</p></dd><dt>Đặt tay</dt><dd><p>Mu bàn tay đặt trên bàn, đầu ngón tay hướng lên, để xương chẩm nằm trong lòng bàn tay</p></dd><dt>Thực hiện</dt><dd><p>Để sức nặng của đầu tự ép lên đầu ngón tay; chờ mô mềm ra, ngón tay lún sâu dần tới cung đốt đội; có thể kéo rất nhẹ về phía đỉnh đầu bằng ngón giữa</p></dd><dt>Thời gian</dt><dd><p>Vài phút, tới khi vùng chẩm mềm hẳn</p></dd><dt>Giải phóng</dt><dd><p>Mô mềm, ấm; đầu “lắng” sâu vào tay</p></dd><dt>Kết thúc</dt><dd><p>Thả lực kéo, chờ khách ổn định rồi mới rút tay</p></dd></dl></section>
+<figure class="fig"><img src="assets/hinh-10.jpg" width="1125" height="843" alt="" loading="lazy" draggable="false"><figcaption><em>Tư thế tay khi giải phóng đáy sọ.</em></figcaption></figure>
+<h4>Kỹ thuật 2 – Giảm áp lồi cầu xương chẩm</h4>
+<section class="tech"><h4>Kỹ thuật: Giảm áp lồi cầu xương chẩm (làm sau kỹ thuật 1)</h4><dl><dt>Đặt tay</dt><dd><p>Ngón giữa (và ngón trỏ) sát đường giữa, gần lỗ chẩm</p></dd><dt>Thực hiện</dt><dd><p>Gập nhẹ đốt xa ngón giữa, ấn đều ra sau và lên trên; khi xương chẩm bắt đầu “trượt”, từ từ chụm hai khuỷu tay lại để ngửa bàn tay và tạo lực tách nhẹ ra sau – ra ngoài</p></dd><dt>Giải phóng</dt><dd><p>Mô mềm hoặc ấm, cảm nhận đều hai bên lỗ chẩm</p></dd><dt>Lưu ý</dt><dd><p>Lực luôn tối thiểu và đều</p></dd></dl></section>
+<h4>Kỹ thuật 3 – CV-4: nén não thất IV, tạo điểm tĩnh</h4>
+<section class="tech"><h4>Kỹ thuật: CV-4</h4><dl><dt>Đặt tay</dt><dd><p>Đan ngón tay thành hình cái bát; ô mô cái đặt hai bên xương chẩm, phía ngoài ụ chẩm ngoài</p></dd><dt>Bắt nhịp</dt><dd><p>Ngồi yên cảm nhận pha gập (giãn) và pha duỗi (thu hẹp)</p></dd><dt>Thực hiện</dt><dd><p>Trong pha duỗi, ép nhẹ vào trong bằng co cơ cẳng tay (không bóp tay); trong pha gập, giữ yên để cản</p></dd><dt>Điểm tĩnh</dt><dd><p>Nhịp chậm dần rồi dừng; giữ khoảng 5 chu kỳ</p></dd><dt>Kết thúc</dt><dd><p>Khi nhịp trở lại mạnh, đều hai bên – thả lực từ từ</p></dd><dt>Lợi ích</dt><dd><p>Thư giãn sâu, ngủ ngon, giảm đau đầu, hỗ trợ giảm stress</p></dd></dl></section>
+<div class="img-grid n4"><div><img src="assets/hinh-11.jpg" width="474" height="251" alt="" loading="lazy" draggable="false"></div><div><img src="assets/hinh-12.jpg" width="475" height="251" alt="" loading="lazy" draggable="false"></div><div><img src="assets/hinh-13.jpg" width="474" height="249" alt="" loading="lazy" draggable="false"></div><div><img src="assets/hinh-14.jpg" width="475" height="249" alt="" loading="lazy" draggable="false"></div></div>
+<p><em>Cách đặt tay CV-4: Lựa chọn A (hàng trên) và Lựa chọn B (hàng dưới).</em></p>
+<h4>Kỹ thuật 4 – Nén và giảm áp trán-chẩm</h4>
+<section class="tech"><h4>Kỹ thuật: Nén trán-chẩm</h4><dl><dt>Đặt tay</dt><dd><p>Ngồi bên phải đầu khách; tay phải dưới xương chẩm, tay trái phủ lên trán</p></dd><dt>Thực hiện</dt><dd><p>Tay trái ấn ra sau, tay phải đẩy xương chẩm ra trước tới khi hết độ “chùng”; có thể nghiêng lực theo đường chéo</p></dd><dt>Thời gian</dt><dd><p>Giữ 30–90 giây rồi thả thật chậm</p></dd></dl></section>
+<section class="tech"><h4>Kỹ thuật: Giảm áp trán-chẩm</h4><dl><dt>Đặt tay</dt><dd><p>Như trên</p></dd><dt>Thực hiện</dt><dd><p>Tay trái kéo nhẹ trán ra trước, tay phải kéo xương chẩm ra sau – tạo sự kéo dài liên tục, không bóp</p></dd><dt>Tác dụng</dt><dd><p>Kéo giãn liềm đại não, giảm căng đầu, cổ</p></dd></dl></section>
+<figure class="fig"><img src="assets/hinh-15.jpg" width="1125" height="840" alt="" loading="lazy" draggable="false"><figcaption><em>Nén trán-chẩm: một tay trên xương trán, một tay đỡ dưới xương chẩm.</em></figcaption></figure>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Phối hợp theo nhịp thở của khách để di chuyển tay nhịp nhàng.</p><p class="exp-q">Mẹo giúp khách thả lỏng cổ để giải phóng đáy sọ dễ hơn</p><p>Cho khách uống một ly nước ấm nhỏ (khoảng 250 ml), xoa bóp nhẹ vùng cổ 2–3 phút rồi mới thao tác.</p></aside>
+<h3 class="chapter" id="chuong-7-xuong-buom">Chương 7. Xương bướm</h3>
+<figure class="fig"><img src="assets/hinh-16.jpg" width="1400" height="788" alt="" loading="lazy" draggable="false"><figcaption><em>Sơ đồ tư duy: Xương bướm</em></figcaption></figure>
+<h4>Vị trí và liên quan</h4>
+<p>Xương bướm nằm giữa đáy sọ như chiếc “then cài”, khớp nối với gần như mọi xương sọ khác và chứa tuyến yên trong hố yên. Các dây thần kinh vận nhãn và dây sinh ba đi qua đây.</p>
+<h4>Dấu hiệu rối loạn thường gặp</h4>
+<ul>
+<li>Đau đầu sau mắt, lan ra thái dương, trán.</li>
+<li>Mỏi mắt, nhìn đôi, khó tập trung nhìn.</li>
+<li>Nghẹt xoang, đau vùng mặt; rối loạn TMJ, nghiến răng.</li>
+<li>Mất cân đối khuôn mặt, lệch khớp cắn.</li>
+<li>Mất cân bằng nội tiết, rối loạn giấc ngủ, “sương mù não”.</li>
+</ul>
+<h4>Huyệt liên quan</h4>
+<p>Thái dương (EX-HN5), Đồng tử liêu (GB1), Ty trúc không (TE23), Suất cốc (GB8), Hạ quan (ST7).</p>
+<h4>Kỹ thuật 1 – Dịch chuyển chẩm-bướm (shunt)</h4>
+<section class="tech"><h4>Kỹ thuật: Dịch chuyển chẩm-bướm</h4><dl><dt>Đặt tay</dt><dd><p>Tay phải ôm xương chẩm làm “mỏ neo”; tay trái ngang trán, ngón cái và ngón trỏ chạm nhẹ cánh lớn xương bướm (ngay sau đuôi mắt)</p></dd><dt>Thực hiện</dt><dd><p>Tì tay vào thân, dịch nhẹ thân người sang trái – phải để xương bướm trượt ngang qua lại</p></dd><dt>Đánh giá</dt><dd><p>Bình thường trượt đều hai bên; lệch một bên gợi ý hạn chế ở khớp bướm-nền</p></dd><dt>Lưu ý</dt><dd><p>Không bóp bằng ngón tay – chuyển động đến từ thân người</p></dd></dl></section>
+<h4>Kỹ thuật 2 – Nâng xương bướm</h4>
+<section class="tech"><h4>Kỹ thuật: Nâng xương bướm</h4><dl><dt>Đặt tay</dt><dd><p>Các ngón ôm xương chẩm, hai ngón cái đặt nhẹ lên cánh lớn xương bướm</p></dd><dt>Ép nhẹ</dt><dd><p>Kéo ngón cái về phía lòng bàn tay vài giây, đưa xương bướm lại gần xương chẩm</p></dd><dt>Nâng</dt><dd><p>Đổi hướng, kéo ngón cái thẳng lên trần để giảm áp khớp bướm-nền; sức nặng đầu chuyển vào lòng bàn tay</p></dd><dt>Giữ</dt><dd><p>Vài giây đến khi cảm nhận mô đổi trương lực, kéo giãn lều tiểu não</p></dd></dl></section>
+<figure class="fig"><img src="assets/hinh-17.jpg" width="771" height="463" alt="" loading="lazy" draggable="false"><figcaption><em>Tư thế tay khi nâng xương bướm – mũi tên chỉ hướng nâng lên.</em></figcaption></figure>
+<h4>Kỹ thuật 3 – Giữ trán-chẩm cho khớp bướm-nền</h4>
+<section class="tech"><h4>Kỹ thuật: Đánh giá 6 hướng chuyển động</h4><dl><dt>Đặt tay</dt><dd><p>Tay dưới ôm xương chẩm, tay trên đặt lên trán với ngón tay trên cánh lớn xương bướm</p></dd><dt>Kiểm tra</dt><dd><p>Dịch trước – sau; lên – xuống; xoắn; gập – duỗi; dịch sang bên; nén – kéo giãn</p></dd><dt>Nhận định</dt><dd><p>Hướng nào dễ – hướng nào cản; chuyển động lệch là “tổn thương” khớp bướm-nền</p></dd><dt>Điều trị</dt><dd><p>Đưa mô về hướng dễ, giữ, đi theo khi mô tự tháo xoắn, chờ điểm tĩnh, rồi đánh giá lại</p></dd></dl></section>
+<h4>Kỹ thuật 4 – Giải phóng “móc” bướm-trán</h4>
+<section class="tech"><h4>Kỹ thuật: Giải phóng “móc”</h4><dl><dt>Tư thế</dt><dd><p>Ngồi đối diện bên cần xử lý</p></dd><dt>Đặt tay</dt><dd><p>Ngón cái tay dưới trên cánh lớn gần bạn, ngón giữa và áp út trên cánh lớn bên kia; ngón trỏ tay trên đặt gần gờ trên ổ mắt</p></dd><dt>Thực hiện</dt><dd><p>Xoay nhẹ ngược kim đồng hồ để đưa xương bướm về tư thế duỗi, đồng thời kéo nhẹ xương trán ra trước</p></dd><dt>Giữ</dt><dd><p>Đến khi ấm, mềm hoặc có nhịp đập</p></dd><dt>Thay thế</dt><dd><p>Có thể làm gián tiếp – nhấn nhẹ thêm vào chỗ khớp bị ép rồi chờ giải phóng</p></dd></dl></section>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Luôn đo các mốc xương và khám kỹ trước khi làm.</p><p class="exp-q">Dấu hiệu trên gương mặt giúp tôi nhận ra xương bướm lệch</p><p>Gò má bên cao bên thấp; hai lỗ tai bên cao bên thấp.</p><p class="exp-q">Ca mất cân đối khuôn mặt cải thiện nhờ xử lý xương bướm</p><p>Theo kinh nghiệm của tôi, chỉnh xương bướm là bước giúp gương mặt cải thiện độ cân đối rõ nhất.</p></aside>
+<h3 class="chapter" id="chuong-8-xuong-thai-duong">Chương 8. Xương thái dương</h3>
+<figure class="fig"><img src="assets/hinh-18.jpg" width="1400" height="788" alt="" loading="lazy" draggable="false"><figcaption><em>Sơ đồ tư duy: Xương thái dương</em></figcaption></figure>
+<h4>Vị trí và liên quan</h4>
+<p>Xương thái dương nằm hai bên sọ, chứa tai trong (thính giác, thăng bằng) và tạo khớp thái dương-hàm với xương hàm dưới. Dây thần kinh mặt, tiền đình-ốc tai đi qua đây.</p>
+<figure class="fig"><img src="assets/hinh-19.jpg" width="874" height="1008" alt="" loading="lazy" draggable="false"><figcaption><em>Hộp sọ nhìn nghiêng: xương thái dương với ống tai ngoài, mỏm chũm, mỏm trâm.</em></figcaption></figure>
+<figure class="video"><div class="video-head"><span class="video-tag">Video</span><span class="video-title">Xương sọ nhìn nghiêng</span></div><video controls preload="none" playsinline controlslist="nodownload noplaybackrate" disablepictureinpicture poster="video/A6_so-nhin-nghieng.jpg" src="video/A6_so-nhin-nghieng.mp4"></video><figcaption>Bật âm thanh để nghe đọc tên từng vị trí xương.</figcaption></figure>
+<h4>Dấu hiệu rối loạn thường gặp</h4>
+<ul>
+<li>Ù tai, nghe kém, cảm giác đầy tai.</li>
+<li>Chóng mặt, mất thăng bằng khi đổi tư thế.</li>
+<li>Rối loạn TMJ: đau hàm, hàm kêu, khó nhai, nghiến răng.</li>
+<li>Đau đầu vùng thái dương, sau tai; lệch hàm, mất cân đối mặt.</li>
+<li>Khó nuốt, khàn tiếng; nhạy cảm với tiếng ồn, lo âu.</li>
+</ul>
+<h4>Huyệt liên quan</h4>
+<p>Thính cung (SI19), Thính hội (GB2), Nhĩ môn (TE21), Ế phong (TE17), Giác tôn (TE20), Hoàn cốt (GB12).</p>
+<h4>Kỹ thuật 1–3 – Ba nghiệm pháp “nhún”</h4>
+<section class="tech"><h4>Kỹ thuật: Nhún khớp chẩm-chũm</h4><dl><dt>Đặt tay</dt><dd><p>Một tay ôm xương chẩm, đầu ngón trên khớp chẩm-chũm; ngón cái và ngón trỏ tay kia giữ mỏm chũm</p></dd><dt>Thực hiện</dt><dd><p>Ngón cái ấn nhẹ mỏm chũm ra sau – vào trong</p></dd><dt>Nhận định</dt><dd><p>Không thấy chuyển động ở khớp là có hạn chế</p></dd></dl></section>
+<section class="tech"><h4>Kỹ thuật: Nhún khớp đỉnh-thái dương</h4><dl><dt>Đặt tay</dt><dd><p>Đầu ngón tay ở điểm asterion (góc sau xương đỉnh, gần mỏm chũm)</p></dd><dt>Thực hiện</dt><dd><p>Ấn nhẹ góc sau xương đỉnh vào trong, cảm nhận chuyển động tương ứng ở khớp</p></dd><dt>Nhận định</dt><dd><p>Cứng, bất động là hạn chế</p></dd></dl></section>
+<section class="tech"><h4>Kỹ thuật: Nhún khớp bướm-thái dương</h4><dl><dt>Đặt tay</dt><dd><p>Một tay trên điểm pterion (thái dương, trên đuôi mắt); tay kia giữ mỏm chũm cùng bên</p></dd><dt>Thực hiện</dt><dd><p>Đưa mỏm chũm ra sau – vào trong</p></dd><dt>Nhận định</dt><dd><p>Bình thường cảm thấy pterion “hé mở”; không hé mở gợi ý hạn chế khớp bướm-thái dương hoặc bướm-nền</p></dd></dl></section>
+<h4>Kỹ thuật 4 – Kéo tai</h4>
+<section class="tech"><h4>Kỹ thuật: Kéo tai giải phóng xương thái dương</h4><dl><dt>Đặt tay</dt><dd><p>Phần thịt ngón cái đặt nhẹ trong tai (gờ đối luân), ngón trỏ – giữa sau vành tai</p></dd><dt>Thực hiện</dt><dd><p>Lực dưới 60 gam; gập thêm cổ tay để kéo nhẹ tai ra sau – ra ngoài góc 45° (không giật tai)</p></dd><dt>Giữ</dt><dd><p>Vài phút, đi theo mọi chuyển động tháo xoắn</p></dd><dt>Kết thúc</dt><dd><p>Thả thật chậm</p></dd><dt>Lợi ích</dt><dd><p>Giải phóng lều tiểu não, cải thiện ù tai, căng thái dương</p></dd></dl></section>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Kéo tai theo hai hướng ngược nhau ở hai bên.</p><p class="exp-q">Kinh nghiệm xử lý khách ù tai, chóng mặt</p><p>Kiểm tra kỹ đốt sống cổ C1 và vùng xương chẩm ngay sau ót.</p><p class="exp-q">Kết hợp kéo tai với day huyệt quanh tai</p><p>Day các huyệt Thính cung, Ế phong, Ế minh.</p></aside>
+<h3 class="chapter" id="chuong-9-xuong-dinh">Chương 9. Xương đỉnh</h3>
+<figure class="fig"><img src="assets/hinh-20.jpg" width="1400" height="788" alt="" loading="lazy" draggable="false"><figcaption><em>Sơ đồ tư duy: Xương đỉnh</em></figcaption></figure>
+<h4>Vị trí và liên quan</h4>
+<p>Hai xương đỉnh tạo nóc và hai bên hộp sọ, nối nhau ở khớp dọc giữa. Liềm đại não bám dọc khớp này, tạo nên xoang tĩnh mạch dọc trên – đường dẫn lưu quan trọng của não.</p>
+<h4>Dấu hiệu rối loạn thường gặp</h4>
+<ul>
+<li>Đau đầu như dải băng siết hoặc “đội mũ bảo hiểm chật”.</li>
+<li>Căng cổ vai, lệch tư thế đầu ra trước.</li>
+<li>Chóng mặt, rối loạn thị giác.</li>
+<li>Mệt mỏi, giảm tập trung, ngủ không sâu, dễ căng thẳng.</li>
+</ul>
+<h4>Huyệt liên quan</h4>
+<p>Bách hội (GV20), Tứ thần thông (EX-HN1), Thông thiên (BL7), Suất cốc (GB8).</p>
+<h4>Đánh giá ba khớp khâu</h4>
+<ul>
+<li><strong>Khớp dọc giữa:</strong> hai tay trên hai xương đỉnh, ép nhẹ vào trong rồi kéo giãn nhẹ ra ngoài.</li>
+<li><strong>Khớp đỉnh-thái dương:</strong> giữ xương đỉnh, nhún nhẹ về phía xương thái dương, so hai bên.</li>
+<li><strong>Khớp đỉnh-chẩm:</strong> đặt tay phần sau xương đỉnh, ấn nhẹ về phía xương chẩm rồi nâng nhẹ.</li>
+</ul>
+<h4>Kỹ thuật – Nâng xương đỉnh</h4>
+<section class="tech"><h4>Kỹ thuật: Nâng xương đỉnh</h4><dl><dt>Đặt tay</dt><dd><p>Đầu ngón tay trên xương đỉnh, cao hơn vành tai khoảng một khoát ngón; nằm giữa khớp vành và khớp lambda; hai ngón cái bắt chéo phía trên khớp dọc giữa (không chạm)</p></dd><dt>Ép nhẹ</dt><dd><p>Co cơ gấp cổ tay để ép nhẹ vào trong, tách xương đỉnh khỏi xương thái dương</p></dd><dt>Nâng</dt><dd><p>Giữ lực ép, nâng chậm lên phía đỉnh đầu; giữ 2–5 phút</p></dd><dt>Tùy chọn</dt><dd><p>Sau khi giải phóng, đặt hai ngón cái hai bên khớp dọc giữa, ấn luân phiên như “bơm” rất nhẹ</p></dd><dt>Lưu ý</dt><dd><p>Không chạm vào xương thái dương</p></dd></dl></section>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Luôn kiểm tra huyết áp và các bệnh lý nền tim mạch để phân biệt nguyên nhân.</p><p class="exp-q">Khách “đau đầu như đội mũ” – kinh nghiệm xử lý của tôi</p><p>Xoa bóp lưu thông vùng đầu cổ trước khi nắn ép.</p><p class="exp-q">Cảm giác khi xương đỉnh “nâng lên” dưới tay</p><p>Có sự trượt rất nhẹ của khớp sọ dưới tay (làm nhiều sẽ cảm nhận được).</p></aside>
+<h3 class="chapter" id="chuong-10-xuong-tran">Chương 10. Xương trán</h3>
+<figure class="fig"><img src="assets/hinh-21.jpg" width="1400" height="788" alt="" loading="lazy" draggable="false"><figcaption><em>Sơ đồ tư duy: Xương trán</em></figcaption></figure>
+<h4>Vị trí và liên quan</h4>
+<p>Xương trán tạo vầng trán và trần hốc mắt, chứa xoang trán và che chở thùy trán – vùng não của tập trung, cảm xúc, ra quyết định.</p>
+<h4>Dấu hiệu rối loạn thường gặp</h4>
+<ul>
+<li>Đau đầu vùng trán, sau mắt; nghẹt xoang trán.</li>
+<li>Mỏi mắt, nhìn mờ; căng vùng trán và lông mày.</li>
+<li>Lông mày, trán cao thấp không đều.</li>
+<li>Đầu óc mơ hồ, dễ cáu gắt, khó ngủ.</li>
+</ul>
+<h4>Huyệt liên quan</h4>
+<p>Ấn đường (EX-HN3), Dương bạch (GB14), Toản trúc (BL2), Thần đình (GV24), Thượng tinh (GV23), Đầu duy (ST8).</p>
+<h4>Kỹ thuật 1 – Giảm áp và vận động xương trán</h4>
+<section class="tech"><h4>Kỹ thuật: Giảm áp xương trán</h4><dl><dt>Đặt tay</dt><dd><p>Đan ngón tay, ô mô út đặt trên góc bên xương trán (trên thái dương), các ngón phủ nhẹ đường giữa trán</p></dd><dt>Thực hiện</dt><dd><p>Khi khách thở ra, ép nhẹ vào trong (vài gam); giữ lực và nâng nhẹ xương trán lên trên – ra trước</p></dd><dt>Giữ</dt><dd><p>Qua nhiều nhịp thở đến khi xương chuyển động tự do, ấm, mềm</p></dd><dt>Kết thúc</dt><dd><p>Để xương trán tự trở về vị trí</p></dd></dl></section>
+<h4>Kỹ thuật 2 – Nâng trán bằng ngón cái</h4>
+<section class="tech"><h4>Kỹ thuật: Nâng trán bằng ngón cái</h4><dl><dt>Đặt tay</dt><dd><p>Các ngón đỡ dưới xương chẩm; phần thịt ngón cái đặt sau đường thái dương trên</p></dd><dt>Thực hiện</dt><dd><p>Ấn nhẹ ra trước – vào trong; sức nặng của sọ tự tạo lực kéo</p></dd><dt>Giữ</dt><dd><p>Vài phút đến khi mềm, ấm</p></dd><dt>Tác dụng</dt><dd><p>Kéo giãn liềm đại não, giải phóng xương trán</p></dd></dl></section>
+<h4>Kỹ thuật 3 – Dang chữ V giải phóng liềm đại não</h4>
+<section class="tech"><h4>Kỹ thuật: Dang chữ V cho liềm đại não</h4><dl><dt>Tư thế</dt><dd><p>Kê gối dưới cổ, để trống ụ chẩm ngoài</p></dd><dt>Đặt tay</dt><dd><p>Ngón giữa và áp út “cưỡi” lên đường giữa trán; 1–2 ngón tay kia chạm nhẹ ụ chẩm ngoài, hướng lực về giữa chữ V</p></dd><dt>Thực hiện</dt><dd><p>Ép nhẹ, đều, liên tục – không ép chuyển động</p></dd><dt>Giải phóng</dt><dd><p>Mềm, ấm, cảm giác dịu dọc đường giữa đầu</p></dd></dl></section>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Kéo nhẹ xương trán lên trên, tay còn lại giữ xương bướm thật nhẹ nhàng.</p><p class="exp-q">Ca đau đầu vùng trán, nghẹt xoang tôi từng xử lý</p><p>Kết hợp nhiều kỹ thuật trên cùng một vùng khớp.</p><p class="exp-q">Mẹo giúp lông mày cân đối hơn</p><p>Kết hợp chỉnh xương bướm.</p></aside>
+<h3 class="chapter" id="chuong-11-xuong-sang">Chương 11. Xương sàng</h3>
+<figure class="fig"><img src="assets/hinh-22.jpg" width="1400" height="788" alt="" loading="lazy" draggable="false"><figcaption><em>Sơ đồ tư duy: Xương sàng</em></figcaption></figure>
+<h4>Vị trí và liên quan</h4>
+<p>Xương sàng nhỏ nhưng quan trọng, nằm giữa hai mắt, tạo thành khoang mũi và một phần hốc mắt. Dây thần kinh khứu giác đi qua mảnh sàng.</p>
+<h4>Dấu hiệu rối loạn thường gặp</h4>
+<ul>
+<li>Nghẹt mũi, viêm xoang tái phát, chảy dịch mũi sau, ho mạn.</li>
+<li>Giảm hoặc mất khứu giác.</li>
+<li>Đau đầu vùng trán, quanh mắt, sống mũi.</li>
+<li>Ngáy, ngưng thở khi ngủ; mất cân đối vùng giữa mặt.</li>
+</ul>
+<h4>Huyệt liên quan</h4>
+<p>Tình minh (BL1), Ấn đường (EX-HN3), Nghênh hương (LI20).</p>
+<h4>Kỹ thuật – Vận động trán-hàm trên và xương sàng</h4>
+<section class="tech"><h4>Kỹ thuật: Vận động xương sàng</h4><dl><dt>Tư thế</dt><dd><p>Đứng bên trái khách</p></dd><dt>Đặt tay</dt><dd><p>Tay trái úp lên trán; tay phải bắt chéo, ngón cái và ngón trỏ giữ phần trên xương hàm trên (dưới khớp trán-hàm trên)</p></dd><dt>Thực hiện</dt><dd><p>Tay trán ấn nhẹ xuống; tay hàm trên đưa nhẹ ra trước – xuống dưới, tách – thả nhịp nhàng theo pha gập ít nhất 1 phút</p></dd><dt>Thay thế</dt><dd><p>Giữ lực tách liên tục đến khi ấm, mềm</p></dd><dt>Lợi ích</dt><dd><p>Dẫn lưu xoang, thông mũi, giải phóng khớp khâu vùng giữa mặt</p></dd></dl></section>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Khách có thể chảy nước mắt nhẹ – đó là phản ứng bình thường.</p><p class="exp-q">Kinh nghiệm hỗ trợ khách viêm xoang mạn</p><p>Kết hợp nắn xương bướm để trợ lực.</p><p class="exp-q">Cảm nhận khi xương sàng giải phóng</p><p>Cổ họng như thông ra, khách cảm thấy có một giọt nước bọt chảy xuống và nuốt xuống nhẹ nhàng.</p></aside>
+<h3 class="chapter" id="chuong-12-xuong-go-ma">Chương 12. Xương gò má</h3>
+<figure class="fig"><img src="assets/hinh-23.jpg" width="1400" height="788" alt="" loading="lazy" draggable="false"><figcaption><em>Sơ đồ tư duy: Xương gò má</em></figcaption></figure>
+<h4>Vị trí và liên quan</h4>
+<p>Xương gò má tạo đường nét gò má và thành ngoài hốc mắt, khớp với xương hàm trên, xương thái dương và xương trán – quyết định nhiều đến sự cân đối khuôn mặt.</p>
+<h4>Dấu hiệu rối loạn thường gặp</h4>
+<ul>
+<li>Gò má hai bên cao thấp, nổi không đều; biểu cảm lệch.</li>
+<li>Đau má, căng mặt, có thể kích thích dây sinh ba.</li>
+<li>Nghẹt xoang hàm, mỏi mắt.</li>
+<li>Rối loạn TMJ, lệch khớp cắn; di chứng sau va đập vùng mặt.</li>
+</ul>
+<h4>Huyệt liên quan</h4>
+<p>Quyền liêu (SI18), Hạ quan (ST7), Thừa khấp (ST1).</p>
+<h4>Kỹ thuật – Giải phóng xương gò má</h4>
+<section class="tech"><h4>Kỹ thuật: Giải phóng xương gò má</h4><dl><dt>Đặt tay</dt><dd><p>Ngón cái trên mặt trước – trên xương gò má, ngay dưới lỗ dưới ổ mắt; các ngón ôm nhẹ hai bên đầu</p></dd><dt>Thực hiện</dt><dd><p>Ấn vài gam; kéo nhẹ ra sau – ra ngoài góc 45° để giảm áp</p></dd><dt>Hướng dễ</dt><dd><p>Thử ra ngoài, ra trước, xuống, lên; giữ hướng ít cản nhất, “xếp chồng” các hướng dễ</p></dd><dt>Giải phóng</dt><dd><p>Mềm, ấm; để gò má tự về vị trí nghỉ</p></dd></dl></section>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Phần này có video hướng dẫn trong khóa chuyên sâu.</p><p class="exp-q">Ca chỉnh gò má cao thấp tiêu biểu</p><p>Sẽ được thực hành mẫu trong video của khóa chuyên sâu.</p><p class="exp-q">Mẹo đánh giá gò má cân đối bằng mắt và tay</p><p>Hướng dẫn trong video của khóa chuyên sâu.</p></aside>
+<h3 class="chapter" id="chuong-13-xuong-ham-tren">Chương 13. Xương hàm trên</h3>
+<figure class="fig"><img src="assets/hinh-24.jpg" width="1400" height="788" alt="" loading="lazy" draggable="false"><figcaption><em>Sơ đồ tư duy: Xương hàm trên</em></figcaption></figure>
+<h4>Vị trí và liên quan</h4>
+<p>Xương hàm trên nâng đỡ hàm răng trên, tạo sàn hốc mắt và khoang mũi, chứa xoang hàm – xoang lớn nhất. Đây là “trung tâm” của vùng giữa mặt.</p>
+<figure class="fig"><img src="assets/hinh-25.jpg" width="1121" height="1400" alt="" loading="lazy" draggable="false"><figcaption><em>Các xương mặt – xương hàm trên (xanh dương) là trung tâm vùng giữa mặt.</em></figcaption></figure>
+<figure class="video"><div class="video-head"><span class="video-tag">Video</span><span class="video-title">Các xương mặt</span></div><video controls preload="none" playsinline controlslist="nodownload noplaybackrate" disablepictureinpicture poster="video/A12_cac-xuong-mat.jpg" src="video/A12_cac-xuong-mat.mp4"></video><figcaption>Bật âm thanh để nghe đọc tên từng vị trí xương.</figcaption></figure>
+<h4>Dấu hiệu rối loạn thường gặp</h4>
+<ul>
+<li>Nghẹt xoang, đau má, chảy dịch mũi sau.</li>
+<li>Lệch khớp cắn, mỏi hàm khi nhai; rối loạn TMJ.</li>
+<li>Mất cân đối mũi, má, hàm răng trên.</li>
+<li>Ngáy, ngưng thở khi ngủ, khó nói một số âm.</li>
+</ul>
+<h4>Huyệt liên quan</h4>
+<p>Nghênh hương (LI20), Nhân trung (GV26), Cự liêu (ST3), Quyền liêu (SI18).</p>
+<h4>Kỹ thuật – Giải phóng xương hàm trên (không cần đặt tay trong miệng)</h4>
+<section class="tech"><h4>Kỹ thuật: Giải phóng cơ bản</h4><dl><dt>Đặt tay</dt><dd><p>Ngón cái hoặc ngón tay trên mặt trước xương hàm trên, dưới lỗ dưới ổ mắt</p></dd><dt>Đánh giá</dt><dd><p>Ấn vài gam, thử 6 hướng: ra ngoài – vào trong, ra sau – ra trước, lên – xuống</p></dd><dt>Thực hiện</dt><dd><p>Giảm áp nhẹ theo hướng dễ, giữ đến khi mềm, ấm</p></dd></dl></section>
+<section class="tech"><h4>Kỹ thuật: Hàm trên và gò má hai bên</h4><dl><dt>Đặt tay</dt><dd><p>Ngón cái trên xương hàm trên, ngón trỏ – giữa trên cung gò má</p></dd><dt>Thực hiện</dt><dd><p>Kéo nhẹ ra trước (giải phóng với xương khẩu cái, bướm), ra ngoài (mở xoang), lên hoặc xuống; giữ hướng dễ</p></dd></dl></section>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Thường đi kèm rối loạn khớp thái dương – hàm.</p><p class="exp-q">Kinh nghiệm với khách lệch khớp cắn, mặt lệch</p><p>Luôn kiểm tra khớp cắn trong những trường hợp này.</p><p class="exp-q">Phối hợp với nha sĩ, bác sĩ khi nào</p><p>Nên kiểm tra khớp cắn và báo cho nha sĩ biết tình trạng, vì có thể ảnh hưởng đến khung răng.</p></aside>
+<h3 class="chapter" id="chuong-14-xuong-ham-duoi-va-khop-thai-duong-ham">Chương 14. Xương hàm dưới và khớp thái dương-hàm</h3>
+<figure class="fig"><img src="assets/hinh-26.jpg" width="1400" height="788" alt="" loading="lazy" draggable="false"><figcaption><em>Sơ đồ tư duy: Xương hàm dưới</em></figcaption></figure>
+<h4>Vị trí và liên quan</h4>
+<p>Xương hàm dưới là xương duy nhất của sọ cử động tự do, khớp với xương thái dương ở khớp thái dương-hàm. Hàm lệch ảnh hưởng đến nhai, nói, thở và cả tư thế đầu cổ.</p>
+<h4>Dấu hiệu rối loạn thường gặp</h4>
+<ul>
+<li>Đau hàm, hàm kêu “lục cục”, khóa hàm, khó nhai.</li>
+<li>Nghiến răng, mòn răng, ê buốt.</li>
+<li>Lệch cằm, nụ cười lệch, khớp cắn lệch.</li>
+<li>Đau tai, ù tai, đau đầu vùng thái dương; căng cổ vai, đầu đưa ra trước.</li>
+</ul>
+<h4>Huyệt liên quan</h4>
+<p>Giáp xa (ST6), Hạ quan (ST7), Địa thương (ST4), Thừa tương (CV24), Ế phong (TE17).</p>
+<h4>Kỹ thuật – Vận động TMJ và giải phóng mô mềm</h4>
+<section class="tech"><h4>Kỹ thuật: Vận động khớp thái dương-hàm</h4><dl><dt>Đặt tay</dt><dd><p>Lòng bàn tay ôm hai bên mặt, ô mô cái ngay trên khớp TMJ, các ngón theo đường viền hàm; không dùng dầu</p></dd><dt>Ép khớp</dt><dd><p>Trượt tay lên trên, kéo da – mạc má tới hết độ chùng; giữ ít nhất 1 phút</p></dd><dt>Kéo giãn</dt><dd><p>Đổi hướng, trượt xuống dưới tới giới hạn không đau; giữ 1 đến vài phút</p></dd><dt>Tháo xoắn</dt><dd><p>Đi theo mọi chuyển động tự phát cho đến khi dừng</p></dd><dt>Lợi ích</dt><dd><p>Giảm đau, giảm tiếng kêu khớp hàm, cân bằng mô mềm quanh hàm</p></dd></dl></section>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Khám khớp thái dương – hàm, đốt sống cổ C1 và hệ sọ – cùng.</p><p class="exp-q">Quy trình riêng của tôi cho khách nghiến răng, đau hàm</p><p>Hướng dẫn chi tiết trong khóa chuyên sâu.</p><p class="exp-q">Bài tập về nhà tôi hướng dẫn khách</p><p>Vận động cơ hàm theo 4 hướng, thay đổi liên tục.</p></aside>
+<h2 class="part" id="phan-iii-ung-dung">PHẦN III – ỨNG DỤNG</h2>
+<h3 class="chapter" id="chuong-15-bang-tra-theo-trieu-chung">Chương 15. Bảng tra theo triệu chứng</h3>
+<figure class="fig"><img src="assets/hinh-27.jpg" width="1400" height="788" alt="" loading="lazy" draggable="false"><figcaption><em>Sơ đồ tư duy: Tra cứu nhanh</em></figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th><p><strong>Triệu chứng</strong></p></th><th><p><strong>Xương cần kiểm tra</strong></p></th><th><p><strong>Kỹ thuật gợi ý</strong></p></th><th><p><strong>Huyệt hỗ trợ</strong></p></th></tr></thead><tbody><tr><td><p>Đau đầu vùng gáy</p></td><td><p>Chẩm, đỉnh</p></td><td><p>Giải phóng đáy sọ, CV-4</p></td><td><p>Phong trì, Phong phủ, Thiên trụ</p></td></tr><tr><td><p>Đau đầu vùng trán, sau mắt</p></td><td><p>Trán, bướm, sàng</p></td><td><p>Giảm áp xương trán, nâng xương bướm</p></td><td><p>Ấn đường, Toản trúc, Dương bạch</p></td></tr><tr><td><p>Đau thái dương, đau nửa đầu</p></td><td><p>Thái dương, bướm, đỉnh</p></td><td><p>Nhún khớp bướm-thái dương, kéo tai</p></td><td><p>Thái dương, Suất cốc</p></td></tr><tr><td><p>Đau hàm, hàm kêu, nghiến răng</p></td><td><p>Thái dương, hàm dưới, hàm trên</p></td><td><p>Vận động TMJ, kéo tai</p></td><td><p>Giáp xa, Hạ quan, Ế phong</p></td></tr><tr><td><p>Nghẹt xoang, nghẹt mũi</p></td><td><p>Trán, sàng, hàm trên, bướm</p></td><td><p>Vận động xương sàng, giải phóng hàm trên</p></td><td><p>Nghênh hương, Tình minh, Ấn đường</p></td></tr><tr><td><p>Mỏi mắt, nhìn mờ</p></td><td><p>Trán, bướm, sàng</p></td><td><p>Giữ trán-chẩm, giảm áp xương trán</p></td><td><p>Tình minh, Toản trúc, Ty trúc không</p></td></tr><tr><td><p>Ù tai, chóng mặt</p></td><td><p>Thái dương, chẩm, bướm</p></td><td><p>Nhún khớp chẩm-chũm, kéo tai</p></td><td><p>Thính cung, Thính hội, Nhĩ môn, Ế phong</p></td></tr><tr><td><p>Cứng cổ, căng vai</p></td><td><p>Chẩm, đỉnh, hàm dưới</p></td><td><p>Giải phóng đáy sọ, giảm áp lồi cầu</p></td><td><p>Phong trì, Thiên trụ</p></td></tr><tr><td><p>Mất ngủ, căng thẳng</p></td><td><p>Chẩm, bướm, trán</p></td><td><p>CV-4, giảm áp trán-chẩm</p></td><td><p>Bách hội, Ấn đường, Phong trì</p></td></tr><tr><td><p>Mất khứu giác</p></td><td><p>Sàng, trán</p></td><td><p>Vận động xương sàng</p></td><td><p>Nghênh hương, Ấn đường</p></td></tr></tbody></table></div>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Khi khách gặp vấn đề, luôn nghĩ tới việc cấu trúc sọ – mặt đã cân bằng hay chưa.</p><p class="exp-q">Ba nhóm khách hàng tôi gặp nhiều nhất và cách tiếp cận</p><p>Khách muốn làm đẹp một cách tự nhiên; khách đau nửa đầu; khách viêm xoang mũi.</p><p>Cách tiếp cận: kiểm tra vị trí đau tương ứng trên đầu, rồi giải thích cho khách hiểu cốt lõi của triệu chứng – nó có thể bắt nguồn từ vùng sọ – mặt đang bị tắc nghẽn.</p><p class="exp-q">Triệu chứng nào tôi luôn chuyển khách đi khám trước</p><p>Nếu khách nhạy cảm quá mức khi được chạm vào, mắt lờ đờ, ánh nhìn yếu – hãy ngừng ngay lập tức và chuyển khách đi khám chuyên khoa thần kinh.</p></aside>
+<h3 class="chapter" id="chuong-16-mat-doi-xung-khuon-mat">Chương 16. Mất đối xứng khuôn mặt</h3>
+<figure class="fig"><img src="assets/hinh-28.jpg" width="1400" height="788" alt="" loading="lazy" draggable="false"><figcaption><em>Sơ đồ tư duy: Mất đối xứng</em></figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th><p><strong>Kiểu mất cân đối</strong></p></th><th><p><strong>Xương liên quan</strong></p></th><th><p><strong>Gợi ý xử lý</strong></p></th></tr></thead><tbody><tr><td><p>Hàm, cằm lệch; nụ cười lệch</p></td><td><p>Hàm dưới, thái dương, hàm trên</p></td><td><p>Vận động TMJ, nhún xương thái dương, giải phóng hàm trên</p></td></tr><tr><td><p>Hai mắt không ngang nhau</p></td><td><p>Trán, bướm, sàng, hàm trên</p></td><td><p>Giữ trán-chẩm, giảm áp xương trán, vận động xương sàng</p></td></tr><tr><td><p>Gò má cao thấp</p></td><td><p>Gò má, hàm trên, bướm, thái dương</p></td><td><p>Giải phóng gò má, hàm trên – gò má hai bên</p></td></tr><tr><td><p>Trán, lông mày lệch</p></td><td><p>Trán, bướm, đỉnh</p></td><td><p>Giảm áp xương trán, nâng xương bướm, nâng xương đỉnh</p></td></tr><tr><td><p>Mũi, đường giữa mặt lệch</p></td><td><p>Sàng, hàm trên, trán, bướm</p></td><td><p>Vận động xương sàng, giải phóng hàm trên, dịch chuyển chẩm-bướm</p></td></tr><tr><td><p>Mất cân đối toàn mặt</p></td><td><p>Bướm (trung tâm), trán, hàm trên, thái dương, gò má</p></td><td><p>Bắt đầu từ xương bướm và khớp bướm-nền, sau đó tới từng vùng</p></td></tr></tbody></table></div>
+<figure class="fig"><img src="assets/hinh-29.jpg" width="876" height="1008" alt="" loading="lazy" draggable="false"><figcaption><em>Hộp sọ nhìn chính diện – so sánh hai bên để nhận ra mất cân đối.</em></figcaption></figure>
+<figure class="video"><div class="video-head"><span class="video-tag">Video</span><span class="video-title">Xương sọ nhìn chính diện</span></div><video controls preload="none" playsinline controlslist="nodownload noplaybackrate" disablepictureinpicture poster="video/A14_so-chinh-dien.jpg" src="video/A14_so-chinh-dien.mp4"></video><figcaption>Bật âm thanh để nghe đọc tên từng vị trí xương.</figcaption></figure>
+<h4>Cách chụp ảnh đánh giá trước – sau</h4>
+<ul>
+<li>Chụp chính diện, ánh sáng đều, khách nhìn thẳng, mặt thư giãn, cùng khoảng cách và chiều cao máy.</li>
+<li>Kẻ đường dọc giữa mặt và các đường ngang qua đồng tử, khóe miệng để so sánh.</li>
+<li>Chụp trước buổi đầu, sau mỗi buổi và sau liệu trình; luôn xin phép khách trước khi dùng ảnh.</li>
+</ul>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Chụp ảnh và khám tìm điểm đau.</p><p class="exp-q">Quy trình đánh giá cân đối khuôn mặt của tôi</p><p>Quan sát khung quanh mắt, gò má và vị trí hai tai – đây là những chỗ dễ nhận ra lệch nhất.</p><p class="exp-q">Số buổi thường cần cho từng mức độ lệch</p><p>Thông thường 1 lần mỗi tuần, liên tục 4–6 tuần.</p></aside>
+<h3 class="chapter" id="chuong-17-quy-trinh-mot-buoi-tri-lieu-mau">Chương 17. Quy trình một buổi trị liệu mẫu</h3>
+<figure class="fig"><img src="assets/hinh-30.jpg" width="1400" height="788" alt="" loading="lazy" draggable="false"><figcaption><em>Sơ đồ tư duy: Một buổi trị liệu</em></figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th><p><strong>Bước</strong></p></th><th><p><strong>Nội dung</strong></p></th><th><p><strong>Thời gian gợi ý</strong></p></th></tr></thead><tbody><tr><td><p>1. Tiếp nhận</p></td><td><p>Hỏi triệu chứng, bệnh sử, chấn thương; sàng lọc chống chỉ định</p></td><td><p>5–10 phút</p></td></tr><tr><td><p>2. Đánh giá</p></td><td><p>Quan sát, chụp ảnh; sờ nắn khớp khâu và nhịp sọ-cùng</p></td><td><p>5–10 phút</p></td></tr><tr><td><p>3. Mở đầu</p></td><td><p>Giải phóng đáy sọ, giảm áp lồi cầu xương chẩm</p></td><td><p>5–10 phút</p></td></tr><tr><td><p>4. Kỹ thuật chính</p></td><td><p>Xử lý xương/khu vực rõ nhất theo bảng tra; đánh giá lại sau mỗi bước</p></td><td><p>20–30 phút</p></td></tr><tr><td><p>5. Cân bằng</p></td><td><p>CV-4 hoặc giảm áp trán-chẩm, chờ điểm tĩnh</p></td><td><p>5–10 phút</p></td></tr><tr><td><p>6. Kết thúc</p></td><td><p>Kiểm tra huyệt liên quan, đánh giá lại, dặn dò, hẹn lịch</p></td><td><p>5 phút</p></td></tr></tbody></table></div>
+<aside class="note"><p class="note-title">Ghi nhớ</p><p>Sau buổi trị liệu, khách có thể thấy buồn ngủ, nhẹ đầu hoặc hơi mỏi trong 24 giờ đầu. Dặn khách uống đủ nước, nghỉ ngơi và tránh vận động mạnh trong ngày.</p></aside>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Luôn cho khách soi gương để tự thấy gương mặt thay đổi ra sao so với trước khi làm.</p><p class="exp-q">Quy trình riêng của DR Minh Long Đào (thứ tự kỹ thuật, thời lượng)</p><p>Hướng dẫn chi tiết trong khóa chuyên sâu.</p><p class="exp-q">Những câu hỏi tôi luôn hỏi khách trước buổi đầu</p><p>“Bao lâu thì có kết quả?” – điều tôi luôn trao đổi rõ với khách trước buổi đầu.</p><p class="exp-q">Liệu trình tôi thường đề xuất (số buổi, khoảng cách)</p><p>1 lần mỗi tuần, trung bình 4–6 tuần, tùy gương mặt (không có con số cố định).</p></aside>
+<h3 class="chapter" id="chuong-18-an-toan-va-chong-chi-dinh">Chương 18. An toàn và chống chỉ định</h3>
+<p>Các kỹ thuật trong cẩm nang rất nhẹ nhàng, nhưng vẫn <strong>không được thực hiện</strong> hoặc phải có ý kiến bác sĩ trong các trường hợp sau:</p>
+<ul>
+<li>Chấn thương đầu, cổ mới xảy ra; nghi ngờ vỡ xương sọ hoặc chấn thương cột sống cổ.</li>
+<li>Xuất huyết não, phình mạch máu não, dị dạng mạch máu não đã biết.</li>
+<li>Tăng áp lực nội sọ, u não; vừa phẫu thuật vùng đầu, mặt, cổ.</li>
+<li>Đau đầu dữ dội đột ngột, kèm sốt, nôn, cứng gáy, yếu liệt, nói khó, nhìn đôi mới xuất hiện – cần đi cấp cứu ngay.</li>
+<li>Nhiễm trùng cấp vùng đầu mặt, viêm tai giữa cấp.</li>
+<li>Rối loạn đông máu nặng hoặc đang dùng thuốc chống đông liều cao (thận trọng).</li>
+</ul>
+<aside class="note"><p class="note-title">Ghi nhớ</p><p>Cẩm nang có giá trị tham khảo và đào tạo kỹ năng, không thay thế chẩn đoán và điều trị y khoa. Khi triệu chứng kéo dài hoặc nặng lên, hãy giới thiệu khách đến bác sĩ chuyên khoa.</p></aside>
+<h4>Nguyên tắc an toàn khi thực hành</h4>
+<ul>
+<li>Luôn dùng lực tối thiểu; dừng ngay nếu khách đau, chóng mặt nhiều hoặc khó chịu.</li>
+<li>Giải thích trước cho khách những gì sẽ làm và các cảm giác có thể gặp.</li>
+<li>Giữ vệ sinh tay, móng tay cắt ngắn, không đeo trang sức khi làm.</li>
+<li>Ghi chép từng buổi để theo dõi tiến triển.</li>
+</ul>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Làm xong, sắc mặt khách hồng lên, ánh mắt sáng hơn, cảm xúc tích cực – đó là dấu hiệu phiên trị liệu đạt hiệu quả.</p><p class="exp-q">Những tình huống tôi từ chối hoặc tạm hoãn trị liệu</p><p>Khách đang quá yếu, mất khả năng nhận thức, không tin tưởng hoặc không hợp tác, hay có vết thương hở.</p><p class="exp-q">Cách tôi phối hợp với bác sĩ</p><p>Ghi chép kỹ tình trạng của khách và phối hợp thao tác cùng bác sĩ.</p></aside>
+<h3 class="chapter" id="phu-luc-a-phieu-ghi-chep-ca">Phụ lục A. Phiếu ghi chép ca</h3>
+<div class="table-wrap"><table><thead><tr><th><p><strong>Mục</strong></p></th><th><p><strong>Nội dung ghi</strong></p></th></tr></thead><tbody><tr><td><p>Họ tên, tuổi, ngày</p></td><td></td></tr><tr><td><p>Lý do đến</p></td><td></td></tr><tr><td><p>Bệnh sử, chấn thương</p></td><td></td></tr><tr><td><p>Đánh giá ban đầu (khớp khâu, nhịp sọ-cùng, cân đối mặt)</p></td><td></td></tr><tr><td><p>Kỹ thuật đã thực hiện</p></td><td></td></tr><tr><td><p>Dấu hiệu giải phóng ghi nhận</p></td><td></td></tr><tr><td><p>Huyệt kiểm tra trước / sau</p></td><td></td></tr><tr><td><p>Phản hồi của khách</p></td><td></td></tr><tr><td><p>Kế hoạch buổi sau</p></td><td></td></tr></tbody></table></div>
+<h3 class="chapter" id="phu-luc-b-thuat-ngu-viet-anh">Phụ lục B. Thuật ngữ Việt – Anh</h3>
+<div class="table-wrap"><table><thead><tr><th><p><strong>Tiếng Việt</strong></p></th><th><p><strong>Tiếng Anh</strong></p></th></tr></thead><tbody><tr><td><p>Liệu pháp sọ-cùng</p></td><td><p>Craniosacral therapy</p></td></tr><tr><td><p>Khớp khâu sọ</p></td><td><p>Cranial suture</p></td></tr><tr><td><p>Màng căng tương hỗ</p></td><td><p>Reciprocal tension membranes (RTMs)</p></td></tr><tr><td><p>Liềm đại não / Lều tiểu não</p></td><td><p>Falx cerebri / Tentorium cerebelli</p></td></tr><tr><td><p>Dịch não tủy</p></td><td><p>Cerebrospinal fluid (CSF)</p></td></tr><tr><td><p>Điểm tĩnh</p></td><td><p>Still point</p></td></tr><tr><td><p>Tháo xoắn</p></td><td><p>Unwinding</p></td></tr><tr><td><p>Giải phóng</p></td><td><p>Release</p></td></tr><tr><td><p>Khớp bướm-nền</p></td><td><p>Sphenobasilar junction (SBJ)</p></td></tr><tr><td><p>Nén não thất IV</p></td><td><p>Compression of the fourth ventricle (CV-4)</p></td></tr><tr><td><p>Giải phóng theo tư thế</p></td><td><p>Positional release therapy (PRT)</p></td></tr><tr><td><p>Khớp thái dương-hàm</p></td><td><p>Temporomandibular joint (TMJ)</p></td></tr></tbody></table></div>
+<aside class="exp"><p class="exp-title">Kinh nghiệm từ DR Minh Long Đào</p><p class="exp-intro">Luôn chụp ảnh khách trước và sau; trong khi làm, luôn theo dõi xem khách có thấy thoải mái không.</p><p class="exp-q">Lời nhắn cuối sách gửi học viên và khách hàng</p><p>Chỉ dùng tay và lực thật nhỏ để di động, không được vội vàng; tâm phải thật tĩnh khi làm để đạt hiệu quả tốt nhất.</p><p class="exp-q">Thông tin liên hệ, khóa học của DR Minh Long Đào</p><p>Vui lòng quét mã Zalo để liên hệ tư vấn viên.</p><div class="exp-img"><img src="assets/hinh-31.jpg" width="980" height="1240" alt="Mã QR Zalo" loading="lazy" draggable="false"><a class="zalo-btn" href="https://zaloapp.com/qr/p/18beeqcpwjab5?src=qr" target="_blank" rel="noopener">Mở Zalo để liên hệ</a></div><p>Liên hệ Zalo: Lê Hoàng Nam – tư vấn viên. Mở Zalo, bấm nút quét QR để kết bạn.</p></aside>
+<h3 class="chapter" id="tai-lieu-tham-khao">Tài liệu tham khảo</h3>
+<h4>Sách và tài liệu chuyên môn</h4>
+<ol>
+<li>Craniosacral Therapy – Cranial Manipulative Techniques. Tài liệu đào tạo tiếng Anh (tài liệu tham khảo chính cho các kỹ thuật nắn chỉnh xương sọ trong cẩm nang).</li>
+<li>Upledger J. E., Vredevoogd J. D. Craniosacral Therapy. Eastland Press, Seattle, 1983.</li>
+<li>Retzlaff E. W., Mitchell F. L. Jr. (chủ biên). The Cranium and Its Sutures: Anatomy, Physiology, Clinical Applications and Current Research. Springer-Verlag, Berlin, 1987.</li>
+<li>Standring S. (chủ biên). Gray’s Anatomy: The Anatomical Basis of Clinical Practice. Ấn bản 42, Elsevier, 2020.</li>
+<li>World Health Organization – Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. Manila, 2008.</li>
+</ol>
+<h4>Bài báo khoa học</h4>
+<ol>
+<li>Heisey S. R., Adams T. Role of cranial bone mobility in cranial compliance. Neurosurgery, 1993; 33(5): 869–877.</li>
+<li>Sabini R. C., Elkowitz D. E. Significance of differences in patency among cranial sutures. Journal of the American Osteopathic Association, 2006; 106(10): 600–604.</li>
+<li>Kostopoulos D. C., Keramidas G. Changes in elongation of falx cerebri during craniosacral therapy techniques applied on the skull of an embalmed cadaver. Cranio, 1992; 10(1): 9–12.</li>
+</ol>
+<h4>Hình ảnh</h4>
+<ul>
+<li>Ảnh bìa: Pexels (giấy phép Pexels, được phép sử dụng thương mại).</li>
+<li>Ảnh lâm sàng, ảnh thao tác và hình minh họa 3D: DR Minh Long Đào.</li>
+<li>Sơ đồ tư duy và sơ đồ kinh lạc: biên soạn cho cẩm nang này.</li>
+</ul>
+<aside class="note"><p class="note-title">Ghi nhớ</p><p>Các thông tin trong cẩm nang mang tính tham khảo và đào tạo kỹ năng, không thay thế chẩn đoán và điều trị y khoa.</p></aside>
+    <p class="endnote">© DR Minh Long Đào. Tài liệu dành riêng cho người đọc được cấp quyền; vui lòng không sao chép hay chia sẻ lại. Nội dung mang tính tham khảo, đào tạo kỹ năng, không thay thế chẩn đoán và điều trị y khoa.</p>
+  </main>
+</div>
+
+<script>
+(function () {
+  // discourage copying, saving and printing (cannot stop screenshots)
+  var block = function (e) { e.preventDefault(); };
+  ["contextmenu", "copy", "cut", "dragstart", "selectstart"].forEach(function (t) { document.addEventListener(t, block); });
+  document.addEventListener("keydown", function (e) {
+    var k = (e.key || "").toLowerCase();
+    if ((e.ctrlKey || e.metaKey) && ["p", "s", "c", "a", "u"].indexOf(k) > -1) e.preventDefault();
+  });
+  window.addEventListener("beforeprint", function () { document.body.setAttribute("data-printing", "1"); });
+
+  // collapse the chapter list on small screens
+  var toc = document.getElementById("toc");
+  if (window.matchMedia("(max-width: 900px)").matches) toc.removeAttribute("open");
+  toc.addEventListener("click", function (e) {
+    if (e.target.tagName === "A" && window.matchMedia("(max-width: 900px)").matches) toc.removeAttribute("open");
+  });
+
+  // reading progress + current chapter highlight
+  var bar = document.getElementById("progress");
+  var links = Array.prototype.slice.call(document.querySelectorAll(".rail a"));
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+  function onScroll() {
+    var h = document.documentElement;
+    var p = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight);
+    bar.style.width = (p * 100).toFixed(2) + "%";
+    var cur = 0;
+    for (var i = 0; i < heads.length; i++) { if (heads[i] && heads[i].getBoundingClientRect().top < 120) cur = i; }
+    links.forEach(function (a, i) { a.classList.toggle("on", i === cur); });
+  }
+  document.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  // only one video plays at a time
+  var vids = document.querySelectorAll("video");
+  vids.forEach(function (v) { v.addEventListener("play", function () { vids.forEach(function (o) { if (o !== v) o.pause(); }); }); });
+})();
+</script>
+
+
+</body>
+</html>
